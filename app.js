@@ -23,9 +23,18 @@ const state = {
 const CATEGORY_LABELS = {
   'el-nino': 'Fenómeno del Niño',
   ingenieria: 'Ingeniería Ambiental',
-  regional: 'Trujillo y Perú',
-  biodiversidad: 'Biodiversidad',
+  regional: 'Trujillo · La Libertad',
+  biodiversidad: 'Perú · Biodiversidad',
+  latam: 'Latinoamérica',
+  mundo: 'Mundo',
   clima: 'Clima y Energía',
+};
+
+const REGION_LABELS = {
+  trujillo: 'Trujillo · La Libertad',
+  peru: 'Perú',
+  latam: 'Latinoamérica',
+  mundo: 'Mundo',
 };
 
 const NASA_CATEGORY_ES = {
@@ -656,7 +665,9 @@ function renderTelemetry(telemetry) {
 
 function renderHeroStory() {
   if (!state.news.length) return;
-  const hero = state.news.find((n) => n.hasRealPhoto) || state.news[0];
+  const hero =
+    state.news.find((n) => (n.region === 'trujillo' || n.region === 'peru') && n.hasRealPhoto) ||
+    state.news[0];
   state.heroStory = hero;
 
   const imgEl = document.getElementById('heroStoryImg');
@@ -672,10 +683,11 @@ function renderHeroStory() {
     imgEl.alt = hero.title;
   }
   if (badgesEl) {
+    const regionLabel = REGION_LABELS[hero.region] || 'Perú';
     const impactText = hero.impact === 'critico' ? 'Portada · Alto impacto' : 'Portada';
     badgesEl.innerHTML = `
       <span class="badge badge-${hero.impact || 'alto'}">${impactText}</span>
-      <span class="badge badge-cat">${escapeHtml(CATEGORY_LABELS[hero.category] || 'Ambiental')}</span>
+      <span class="badge badge-cat">${escapeHtml(regionLabel)}</span>
     `;
   }
   if (titleEl) titleEl.textContent = hero.title;
@@ -708,12 +720,20 @@ function getFilteredNews() {
     const matchCat =
       state.activeCategory === 'all'
         ? true
-        : state.activeCategory === 'critico'
-        ? item.impact === 'critico' || item.impact === 'alto'
+        : state.activeCategory === 'trujillo'
+        ? item.region === 'trujillo'
+        : state.activeCategory === 'peru'
+        ? item.region === 'peru' || item.region === 'trujillo'
+        : state.activeCategory === 'latam'
+        ? item.region === 'latam'
+        : state.activeCategory === 'mundo'
+        ? item.region === 'mundo'
         : item.category === state.activeCategory;
     if (!matchCat) return false;
     if (!q) return true;
-    return `${item.title} ${item.summary} ${item.source} ${item.category}`.toLowerCase().includes(q);
+    return `${item.title} ${item.summary} ${item.source} ${item.category} ${item.region || ''}`
+      .toLowerCase()
+      .includes(q);
   });
 }
 
@@ -734,7 +754,7 @@ function renderEditorialMosaic() {
     .map((item, idx) => {
       const impactLabel =
         item.impact === 'critico' ? 'Crítico' : item.impact === 'alto' ? 'Alto impacto' : 'Actualidad';
-      const catLabel = CATEGORY_LABELS[item.category] || 'Ambiental';
+      const catLabel = REGION_LABELS[item.region] || CATEGORY_LABELS[item.category] || 'Ambiental';
 
       if (idx < 2) {
         return `
@@ -1120,14 +1140,16 @@ function bindEvents() {
 async function fetchLiveRssUpdates() {
   const liveFeeds = [
     {
-      name: 'Mongabay Latam',
+      name: 'Mongabay Latam · Perú',
       category: 'biodiversidad',
-      url: 'https://es.mongabay.com/feed/',
+      region: 'peru',
+      url: 'https://es.mongabay.com/tag/peru/feed/',
     },
     {
-      name: 'ONU Noticias · Clima',
-      category: 'clima',
-      url: 'https://news.un.org/feed/subscribe/es/news/topic/climate-change/feed/rss.xml',
+      name: 'Mongabay Latam',
+      category: 'latam',
+      region: 'latam',
+      url: 'https://es.mongabay.com/feed/',
     },
   ];
 
@@ -1150,7 +1172,7 @@ async function fetchLiveRssUpdates() {
           const img = item.thumbnail || item.enclosure?.link || '';
           const validImg = /^https?:\/\//i.test(img) ? img : null;
           return {
-            id: `live-${feed.category}-${i}-${Date.now().toString(36)}`,
+            id: `live-${feed.region}-${i}-${Date.now().toString(36)}`,
             title: item.title,
             summary,
             paragraphs: [
@@ -1165,11 +1187,14 @@ async function fetchLiveRssUpdates() {
               validImg ||
               'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80',
             hasRealPhoto: Boolean(validImg),
+            region: feed.region,
             category: feed.category,
             impact: /emergencia|crisis|niño|niña|incendio|sequía|extremo|alerta/i.test(item.title)
               ? 'critico'
               : 'alto',
-            publishedAt: item.pubDate ? new Date(item.pubDate.replace(' ', 'T') + 'Z').toISOString() : new Date().toISOString(),
+            publishedAt: item.pubDate
+              ? new Date(item.pubDate.replace(' ', 'T') + 'Z').toISOString()
+              : new Date().toISOString(),
           };
         });
       })
@@ -1185,7 +1210,10 @@ async function fetchLiveRssUpdates() {
     const newUnique = freshItems.filter((item) => !existingKeys.has(item.title.toLowerCase().slice(0, 58)));
     if (!newUnique.length) return;
 
-    state.news = [...newUnique, ...state.news];
+    const regionRank = { trujillo: 4, peru: 3, latam: 2, mundo: 1 };
+    state.news = [...newUnique, ...state.news].sort(
+      (a, b) => (regionRank[b.region] || 1) - (regionRank[a.region] || 1)
+    );
     renderHeroStory();
     renderTicker();
     renderEditorialMosaic();

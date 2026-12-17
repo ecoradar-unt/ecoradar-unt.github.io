@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:45:06.022Z",
+  "updatedAt": "2026-12-17T02:19:15.286Z",
   "institution": {
     "university": "Universidad Nacional de Trujillo (UNT)",
     "school": "Escuela Profesional de Ingeniería Industrial",
@@ -7,27 +7,24 @@
     "professor": "Dr. Ing. Jorge Enrique Medina Rodríguez"
   },
   "telemetry": {
-    "location": "Trujillo, La Libertad, Perú (UNT)",
+    "location": "Trujillo, La Libertad, Perú",
     "latitude": -8.1116,
     "longitude": -79.0288,
     "currentWeather": {
-      "time": "2026-12-16T20:45",
+      "time": "2026-12-16T21:15",
       "interval": 900,
       "temperature_2m": 27.2,
-      "relative_humidity_2m": 80,
-      "wind_speed_10m": 13.9,
-      "wind_direction_10m": 163,
-      "weather_code": 51,
+      "relative_humidity_2m": 81,
+      "wind_speed_10m": 14.2,
       "cloud_cover": 99
     },
     "currentAir": {
-      "time": "2026-12-16T20:00",
+      "time": "2026-12-16T21:00",
       "interval": 3600,
       "us_aqi": 45,
-      "pm10": 14.7,
+      "pm10": 14.6,
       "pm2_5": 9.3,
-      "uv_index": 0,
-      "ozone": 39
+      "uv_index": 0
     }
   },
   "nasaEvents": [
@@ -242,28 +239,19 @@
   ],
   "videos": [
     {
-      "id": "nasa-earth-climate",
-      "youtubeId": "G4H1N_yXBiA",
-      "title": "Cómo funciona el Cambio Climático: evidencia satelital global",
-      "source": "National Geographic",
-      "duration": "03:05",
-      "category": "Clima Global",
-      "description": "Explicación visual de alto impacto sobre el efecto invernadero, el calentamiento de los océanos y su relación directa con fenómenos extremos."
-    },
-    {
       "id": "el-nino-explained",
       "youtubeId": "WPA-KpldDVc",
-      "title": "¿Qué es el Fenómeno del Niño y cómo altera las costas del Pacífico?",
-      "source": "Met Office • Ciencia Climática",
+      "title": "¿Qué es el Fenómeno del Niño y cómo altera las costas del Pacífico y Perú?",
+      "source": "Met Office · Ciencia Climática",
       "duration": "03:20",
       "category": "Fenómeno del Niño",
-      "description": "Animación científica de los vientos alisios, el calentamiento superficial del océano Pacífico y sus efectos en lluvias y sequías en Sudamérica."
+      "description": "Explicación visual de los vientos alisios, el calentamiento superficial del océano Pacífico y sus efectos en lluvias y sequías en Sudamérica y la costa peruana."
     },
     {
       "id": "wind-energy-eng",
       "youtubeId": "xy9nj94xvKA",
       "title": "Cómo la Ingeniería Eólica transforma el viento en energía limpia",
-      "source": "TED-Ed • Ingeniería",
+      "source": "TED-Ed · Ingeniería",
       "duration": "05:02",
       "category": "Ingeniería Ambiental",
       "description": "Principios aerodinámicos y de ingeniería detrás de los modernos aerogeneradores y cómo reducen la huella de carbono industrial."
@@ -274,280 +262,235 @@
       "title": "Economía Circular: rediseñando la industria para cero residuos",
       "source": "Ellen MacArthur Foundation",
       "duration": "03:48",
-      "category": "Ingeniería Industrial & Ambiental",
+      "category": "Ingeniería Industrial y Ambiental",
       "description": "Cómo la ingeniería industrial y ambiental se unen para eliminar desperdicios, regenerar ecosistemas y crear ciclos productivos sostenibles."
+    },
+    {
+      "id": "nasa-earth-climate",
+      "youtubeId": "G4H1N_yXBiA",
+      "title": "Cómo funciona el Cambio Climático: evidencia satelital global",
+      "source": "National Geographic",
+      "duration": "03:05",
+      "category": "Clima Global",
+      "description": "Evidencia visual de alto impacto sobre el efecto invernadero, el calentamiento oceánico y su relación directa con fenómenos extremos."
     }
   ],
   "news": [
     {
-      "id": "onu-clima-aHR0cHM6Ly9u",
-      "title": "El Niño amenaza a más de dos millones de niños en Burundi",
-      "summary": "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la l…",
-      "paragraphs": [
-        "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la l…",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542294",
-      "source": "Noticias ONU - Mirada global Historias humanas",
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
-      "hasRealPhoto": true,
-      "category": "clima",
-      "impact": "critico",
-      "priority": 16,
-      "publishedAt": "2026-12-14T12:00:00.000Z"
-    },
-    {
-      "id": "onu-clima-aHR0cHM6Ly9u",
-      "title": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
-      "summary": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
-      "paragraphs": [
-        "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542262",
-      "source": "Noticias ONU - Mirada global Historias humanas",
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
-      "hasRealPhoto": true,
-      "category": "clima",
-      "impact": "critico",
-      "priority": 16,
-      "publishedAt": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "Los centros de datos de la IA se expanden sobre un valle que se queda sin agua en Perú",
-      "summary": "“Antes, cuando pasábamos el puente sobre el río Lurín, solo veíamos chacras. Ahora todo está cubierto de fábricas. La demanda de agua es más alta para todos”. La expresión de la agroecóloga Carmen Felipe-Morales, doctora en ciencias del…",
-      "paragraphs": [
-        "“Antes, cuando pasábamos el puente sobre el río Lurín, solo veíamos chacras. Ahora todo está cubierto de fábricas. La demanda de agua es más alta para todos”. La expresión de la agroecóloga Carmen Felipe-Morales, doctora en ciencias del…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
-      "url": "https://es.mongabay.com/2026/12/expansion-centros-datos-valle-peruano-sin-agua/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15132428/ABRE-GTD-768x512.jpg",
-      "hasRealPhoto": true,
-      "category": "biodiversidad",
-      "impact": "alto",
-      "priority": 15,
-      "publishedAt": "2026-12-17T01:45:01.338Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "Argentina: la megaminería de cobre y oro divide a la provincia de Mendoza mientras Gobierno y Justicia avanzan contra ambientalistas",
-      "summary": "“El agua vale más que el oro”. En Mendoza, la frase aparece en paredes, remeras, tazas y banderas. No es solo una consigna ambiental: resume una disputa por el modelo productivo de una provincia donde el agua de deshielo es clave para la…",
-      "paragraphs": [
-        "“El agua vale más que el oro”. En Mendoza, la frase aparece en paredes, remeras, tazas y banderas. No es solo una consigna ambiental: resume una disputa por el modelo productivo de una provincia donde el agua de deshielo es clave para la…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
-      "url": "https://es.mongabay.com/2026/12/argentina-megamineria-cobre-oro-mendoza-criminalizacion-ambientalistas/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15145036/IMG_1977-768x512.jpg",
-      "hasRealPhoto": true,
-      "category": "biodiversidad",
-      "impact": "alto",
-      "priority": 15,
-      "publishedAt": "2026-12-17T01:45:01.338Z"
-    },
-    {
-      "id": "onu-clima-aHR0cHM6Ly9u",
-      "title": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
-      "summary": "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
-      "paragraphs": [
-        "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542248",
-      "source": "Noticias ONU - Mirada global Historias humanas",
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
-      "hasRealPhoto": true,
-      "category": "clima",
-      "impact": "critico",
-      "priority": 16,
-      "publishedAt": "2026-12-04T12:00:00.000Z"
-    },
-    {
-      "id": "onu-clima-aHR0cHM6Ly9u",
-      "title": "El Niño, Cisjordania, Ucrania, baterías… Las noticias del jueves",
-      "summary": "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones e…",
-      "paragraphs": [
-        "El Niño más fuerte de la historia amenaza con elevar aún más las temperaturas en 2027. Cisjordania: Un abuelo muere tiroteado en su casa por un soldado israelí. Al menos 33 muertos y 217 heridos en tres días de ataques rusos con drones e…",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542242",
-      "source": "Noticias ONU - Mirada global Historias humanas",
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-07-2025-UNDP-Peru-agrobiodiversity-06.jpg/image560x340cropped.jpg",
-      "hasRealPhoto": true,
-      "category": "clima",
-      "impact": "critico",
-      "priority": 16,
-      "publishedAt": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "S. Maria: la nueva «serpiente ciega» nombrada en homenaje a una mujer esclavizada que ayudó a restaurar un bosque en Brasil",
-      "summary": "Un equipo de científicos describió una nueva especie de cecilia, un anfibio excavador sin patas conocido a veces como “serpiente ciega”, que al parecer habita solo en el estado brasileño de Río de Janeiro. El hallazgo se publicó en septi…",
-      "paragraphs": [
-        "Un equipo de científicos describió una nueva especie de cecilia, un anfibio excavador sin patas conocido a veces como “serpiente ciega”, que al parecer habita solo en el estado brasileño de Río de Janeiro. El hallazgo se publicó en septi…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
-      "url": "https://es.mongabay.com/short-article/2026/12/nueva-serpiente-ciega-nombrada-homenaje-mujer-esclavizada-ayudo-restaurar-bosque-brasil/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/14205131/c2-768x512.jpg",
-      "hasRealPhoto": true,
-      "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.339Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "Pequeños proyectos comunitarios ayudan a recuperar los arrecifes de ostras perdidos en el mundo",
-      "summary": "Durante generaciones, las familias de Pointe-au-Chien, comunidad pesquera de la costa de Luisiana, trituraron conchas de ostras para mezclarlas con el barro de sus chozas de palmito. También las convirtieron en joyas, y comían ostras en…",
-      "paragraphs": [
-        "Durante generaciones, las familias de Pointe-au-Chien, comunidad pesquera de la costa de Luisiana, trituraron conchas de ostras para mezclarlas con el barro de sus chozas de palmito. También las convirtieron en joyas, y comían ostras en…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://es.mongabay.com/short-article/2026/12/proyectos-comunitarios-recuperar-arrecifes-ostras/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15211303/Pequenos-proyectos-comunitarios-ayudan-a-devolver-a-la-vida-los-arrecifes-de-ostras-perdidos-en-el-mundo-768x512.jpg",
-      "hasRealPhoto": true,
-      "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.338Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "Balance ambiental de Chile 2026: retrocesos regulatorios, recortes presupuestarios y presiones en el borde costero",
-      "summary": "El 11 de marzo de 2026 marcó un punto de quiebre en la política ambiental chilena. Apenas un día después de asumir la presidencia, el gobierno de José Antonio Kast retiró de la Contraloría General de la República —el órgano autónomo enca…",
-      "paragraphs": [
-        "El 11 de marzo de 2026 marcó un punto de quiebre en la política ambiental chilena. Apenas un día después de asumir la presidencia, el gobierno de José Antonio Kast retiró de la Contraloría General de la República —el órgano autónomo enca…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://es.mongabay.com/2026/12/balance-ambiental-chile-2026-retrocesos-regulatorios-recortes-presupuestarios/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/08/09004241/Penco-sin-minera-6-768x512.jpg",
-      "hasRealPhoto": true,
-      "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.338Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
       "title": "Los mejores reportajes ambientales de Perú en 2026: del crimen organizado que avanza en la Amazonía a mujeres indígenas que protegen sus tierras con ciencia",
       "summary": "En Perú, los últimos 12 meses de noticias ambientales revelan que el crimen organizado no deja de crecer. Cada vez más, las áreas naturales protegidas y los pueblos indígenas de la Amazonía sufren los impactos de la minería ilegal de oro…",
       "paragraphs": [
         "En Perú, los últimos 12 meses de noticias ambientales revelan que el crimen organizado no deja de crecer. Cada vez más, las áreas naturales protegidas y los pueblos indígenas de la Amazonía sufren los impactos de la minería ilegal de oro…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
       ],
       "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
       "url": "https://es.mongabay.com/2026/12/mejores-reportajes-2026-peru-crimen-organizado-mujeres-indigenas-ciencia/",
-      "source": "Mongabay Latam",
+      "source": "Mongabay Latam · Perú",
       "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/07/18204020/Foto-3-GRIFOS-EN-PUERTO-DE-NAUTA-768x512.jpg",
       "hasRealPhoto": true,
+      "region": "peru",
       "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.338Z"
+      "impact": "critico",
+      "publishedAt": "2026-12-17T02:19:12.970Z"
     },
     {
-      "id": "mongabay-aHR0cHM6Ly9l",
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "Limpieza y descolmatación de cuatro puntos críticos registra 68 % de avance en La Libertad",
+      "summary": "Limpieza y descolmatación de cuatro puntos críticos registra 68 % de avance en La Libertad AGROPERÚ Informa",
+      "paragraphs": [
+        "Limpieza y descolmatación de cuatro puntos críticos registra 68 % de avance en La Libertad AGROPERÚ Informa",
+        "Esta cobertura de AGROPERÚ Informa presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUFZBUGZSX2ZkTEdnV1M1b2VnUGtfUHNwdFBnUGlhWlBEWnpqVFQ0YmlhQm12dHlPV19TcDlOTkNoRHNIU2pvQWdlbmhNRzZkdmp5OEItQ1pONjBhcFU0emxJNFdjUzlaWTd0WkcxRzRzWGl1cnZ5SGZZbmV3QWJVOGpfNVFFdUQwak4wOEFVdlRGa0lMM0p5Tk0zdlh1QUdraWVySzdITGRtODNXRXZZUlpNZw?oc=5",
+      "source": "AGROPERÚ Informa",
+      "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "critico",
+      "publishedAt": "2026-12-16T12:32:34.000Z"
+    },
+    {
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "Trujillo: senador destaca obras ante lluvias y alerta por El Niño",
+      "summary": "Trujillo: senador destaca obras ante lluvias y alerta por El Niño soltv peru",
+      "paragraphs": [
+        "Trujillo: senador destaca obras ante lluvias y alerta por El Niño soltv peru",
+        "Esta cobertura de soltv peru presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3JOWGNMeU03NW9Dd0M0TUJfSHdESmFhSGJTZGJRUTR6Q185RUJDU3lVbFZsZEVYdy1jMVYzaFpSempKekpzQk05Yi13eFcwUzZqNk1MYlNVMEdldjAwbXN0cGJXUnJjRGdOU3l0R2xsX2F6bmtzek04cDdXbnNXd2ZhUUU?oc=5",
+      "source": "soltv peru",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "alto",
+      "publishedAt": "2026-12-16T14:29:11.000Z"
+    },
+    {
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "GORE La Libertad reconoce que agua de lluvias en Trujillo no podrán controlarse y pide maquinaria pesada",
+      "summary": "GORE La Libertad reconoce que agua de lluvias en Trujillo no podrán controlarse y pide maquinaria pesada Investiga",
+      "paragraphs": [
+        "GORE La Libertad reconoce que agua de lluvias en Trujillo no podrán controlarse y pide maquinaria pesada Investiga",
+        "Esta cobertura de Investiga presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSjVVZTYxdF9wZHZ4R09EaFlmVGZlVm1IcnZ2V3lfQ29DUDhITlU3VExvaDNheXVTMkMwemgxS0RQNVV4SnZzQjFOOF9fUGlsWXhzM1YxMThxcGVRN2xzX1hvQ2VBdEpfV0NPMmpGdG5sZ0V1SUNVQ1BEdEtISXUzUHhlZkFUZWZzUkwwYzN3WFRfdHZIWHVsaTZTSzN0R09XZXM2Ul9IRkVQMjRvR3BUQXB6MWhPV2hZVFhkMmE3dXdNVEFBS2lSOW4yRVZTSFF5bGdDbE5vXzY?oc=5",
+      "source": "Investiga",
+      "imageUrl": "https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "alto",
+      "publishedAt": "2026-12-15T21:58:07.000Z"
+    },
+    {
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "Senamhi advierte lluvias en La Libertad y otras nueve regiones desde este martes 15 al jueves 17 de diciembre",
+      "summary": "Senamhi advierte lluvias en La Libertad y otras nueve regiones desde este martes 15 al jueves 17 de diciembre Buena Pepa",
+      "paragraphs": [
+        "Senamhi advierte lluvias en La Libertad y otras nueve regiones desde este martes 15 al jueves 17 de diciembre Buena Pepa",
+        "Esta cobertura de Buena Pepa presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kemJid25XenV1cU5kYmJBakEtUk5zSlI0S1I1eWc1S2hBaW9MNEZ2RWU3SFN3alhHVnVkZXRPdnZ4alhJRERESENwZjFHT1VraHlPd1M4MGdwUmFFc3JteEx5MTJsNzVRVkFoM0M0NGlFdGI4UktZU0FB?oc=5",
+      "source": "Buena Pepa",
+      "imageUrl": "https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "alto",
+      "publishedAt": "2026-12-15T03:22:16.000Z"
+    },
+    {
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Fuertes lluvias azotan a Pacasmayo, en La Libertad, dejando inundadas las calles, mercado y comercios. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
+      "summary": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Fuertes lluvias azotan a Pacasmayo, en La Libertad, dejando inundadas las calles, mercado y comercios. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitos…",
+      "paragraphs": [
+        "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Fuertes lluvias azotan a Pacasmayo, en La Libertad, dejando inundadas las calles, mercado y comercios. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitos…",
+        "Esta cobertura de Facebook presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTGlzeHdJek1VdWpFTGc4S1lhcHRuZ3A0a2ZiTmRVOXRtTWI1X2NQa25pRENlei1SS1BfMFg1ZlN3UWQwWTZBdi02VG1ERWRKb01NZGU4dzVsbGdwT0d1OWw4cG5haFlfdnpUVUpweHJxQktKaUJqVTJzWU8ydExZT3pTSGtpN1UxUmhYZUZkb0drbnVfOEI1clFSWEUtYzVab3RnLVRIakRTRFAxVkRYb2tsanRFWGNwczdobUxvNnE3QmhTV3hPdi1NNjl4WjdxbmdMMUpCSEdMdS1IMzdDTzJPZ1dSNXFOV2xrZA?oc=5",
+      "source": "Facebook",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "alto",
+      "publishedAt": "2026-12-12T03:02:01.000Z"
+    },
+    {
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "Predicción del estado del tiempo en Trujillo para mañana",
+      "summary": "Predicción del estado del tiempo en Trujillo para mañana Infobae",
+      "paragraphs": [
+        "Predicción del estado del tiempo en Trujillo para mañana Infobae",
+        "Esta cobertura de Infobae presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWtUQWdGODFCVkpmaFExbkpSRUlKUjRJVUZKQnMyZWNEOVJXNklwdkJEQklRN0JOdDRHZmZjYm5yV292SUVzWUpPUm5uZnJmdnNoelFxcnVDREtZYWYtNTB3bWRUTnBZd3MzTHE4MFdiTVlPcldQWVB6aGxqRnR5b0tUSXhfMmRTNFRtNk9EM1Z5UVo3QkJtTTFFUm5MUdIBuAFBVV95cUxORWlPTWRGblNIVGhfVUZwX0V4R2FENjdMRHNGQkVacl9DVzJtYUJkNG9nMDRuMDlBNzhGblpNVWV2Z2tFYUxvYWtBdWFRWDlWanM1UzA1c1dfWldnbEpWalVUdkdKZGQydG1FN0tYbmtjYlFacnJDNktMZmlvejduU05WYUZLZG5xLTFmTVZhdDk1QldHdXJ0bTRhUWZyX1RpY3dZbHZFajNyOVFwTWtIcVktcHBYaEhP?oc=5",
+      "source": "Infobae",
+      "imageUrl": "https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "relevante",
+      "publishedAt": "2026-12-16T22:16:00.000Z"
+    },
+    {
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "GORE La Libertad pide maquinaria pesada y advierte que lluvias en Trujillo no podrán controlarse",
+      "summary": "GORE La Libertad pide maquinaria pesada y advierte que lluvias en Trujillo no podrán controlarse Diario Ahora",
+      "paragraphs": [
+        "GORE La Libertad pide maquinaria pesada y advierte que lluvias en Trujillo no podrán controlarse Diario Ahora",
+        "Esta cobertura de Diario Ahora presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXgwNktXUncya3B4aUxJRk1hSC1fVUdLa180ckp4dHpNLUZsRTRIWXFoOVEtekZlV09xUzF0VVJuZS1fWmYydkFEcEZram1MWW1CeVk2cVNPN0xHUlNaVzFFZkFHVDVJd1V5d1NfNEVGbTBMY0s4djg5R3JwVGJvZUFB?oc=5",
+      "source": "Diario Ahora",
+      "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "relevante",
+      "publishedAt": "2026-12-16T17:55:32.000Z"
+    },
+    {
+      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
+      "title": "Lluvias intensas golpearán a Trujillo durante el verano",
+      "summary": "Lluvias intensas golpearán a Trujillo durante el verano Diario Correo",
+      "paragraphs": [
+        "Lluvias intensas golpearán a Trujillo durante el verano Diario Correo",
+        "Esta cobertura de Diario Correo presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOakRYOUNqeWdnYXpMOHVpbnJuQTl0a3RvR2h6Rl9aZmoyZmZxcDBTalR0TTE3UDMtVUlKRS1iVFJMbURnM0I3UXBBTExuOHZaMEpPODVJempZVFBBZFJ3WGxqY3JVUG1NbTVMX092bkdnc01TeWUwNTBrUWVDcm1Ea0dzTTlXWUVUWnB2Zkk1SUNfY1ltS0xXeUxHZzFRZmV1VkNjSmRJUk9jWk1kOExNdDU0dk9hVEFvYm4tUtIB0AFBVV95cUxQaWtTYW5zUkdwbHZCTnFRUE5FUUs3WEdWT1g2bWZUdVg3S3puMFdpNUJRTDl5NXVCd2t0QWUxbVdXWGh3cXRMa3hPaC1PUXVXUl9aSFRxZjJRczJ2RzVqWkp4RWRUZ2NWN2ZjOTBjRm8wVWh5Rjl5RTRUTzNSYlloVDFrdkl4N3ZyZWl2b1BzODdmLTJyb2VoTmt5VzlpTHFpMEdzdnJ0MnJ3VEZwX3dWcjZUQ0tCaEtoSlJ0OVJBUzc1cnNCRnFLMnRpMFg3eXlN?oc=5",
+      "source": "Diario Correo",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "trujillo",
+      "category": "regional",
+      "impact": "relevante",
+      "publishedAt": "2026-12-16T13:31:33.000Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
       "title": "Perú: Ley MAPE amplía plazo de sistema permisivo con la minería ilegal y plantea eliminar el mercurio hasta 2030",
       "summary": "La Cámara de Senadores de Perú aprobó el sábado 12 de diciembre la Ley de Minería Artesanal y Pequeña Minería (MAPE), una norma que busca formalizar a los mineros de pequeña escala. La versión final del texto ha generado críticas por la…",
       "paragraphs": [
         "La Cámara de Senadores de Perú aprobó el sábado 12 de diciembre la Ley de Minería Artesanal y Pequeña Minería (MAPE), una norma que busca formalizar a los mineros de pequeña escala. La versión final del texto ha generado críticas por la…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
       ],
       "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
       "url": "https://es.mongabay.com/short-article/2026/12/peru-ley-mape-mineria-ilegal-eliminacion-mercurio-2030/",
-      "source": "Mongabay Latam",
+      "source": "Mongabay Latam · Perú",
       "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15202647/mineros-de-confemin-frente-al-congreso-768x512.jpg",
       "hasRealPhoto": true,
+      "region": "peru",
       "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.338Z"
+      "impact": "critico",
+      "publishedAt": "2026-12-17T02:19:12.970Z"
     },
     {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "El misterio de los lobos longevos: estudio sugiere que las manadas que conviven con pueblos indígenas podrían vivir más años",
-      "summary": "Los biólogos estiman que los lobos viven hasta los seis años en promedio, pero un grupo de científicos documentó a un lobo de 11 años en la costa de la Columbia Británica, en Canadá, donde está el pueblo indígena haíɫzaqv. Según un estud…",
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "Argentina: la megaminería de cobre y oro divide a la provincia de Mendoza mientras Gobierno y Justicia avanzan contra ambientalistas",
+      "summary": "“El agua vale más que el oro”. En Mendoza, la frase aparece en paredes, remeras, tazas y banderas. No es solo una consigna ambiental: resume una disputa por el modelo productivo de una provincia donde el agua de deshielo es clave para la…",
       "paragraphs": [
-        "Los biólogos estiman que los lobos viven hasta los seis años en promedio, pero un grupo de científicos documentó a un lobo de 11 años en la costa de la Columbia Británica, en Canadá, donde está el pueblo indígena haíɫzaqv. Según un estud…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
+        "“El agua vale más que el oro”. En Mendoza, la frase aparece en paredes, remeras, tazas y banderas. No es solo una consigna ambiental: resume una disputa por el modelo productivo de una provincia donde el agua de deshielo es clave para la…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
       ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://es.mongabay.com/short-article/2026/12/lobos-longevos-estudio-convivencia-pueblos-indigenas/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15201236/WhatsApp-Image-2026-12-15-at-3.12.20-PM-768x512.jpeg",
+      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
+      "url": "https://es.mongabay.com/2026/12/argentina-megamineria-cobre-oro-mendoza-criminalizacion-ambientalistas/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15145036/IMG_1977-768x512.jpg",
       "hasRealPhoto": true,
+      "region": "peru",
       "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.338Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "Un nuevo murciélago con cara de perro revela la extraordinaria biodiversidad del bosque de la Mata Atlántica",
-      "summary": "Un equipo de científicos describió una nueva especie de murciélago insectívoro del género conocido como cara de perro, por la forma de la cabeza y el hocico. Se trata del murciélago cara de perro rufo del sur (Molossops olrogi), que habi…",
-      "paragraphs": [
-        "Un equipo de científicos describió una nueva especie de murciélago insectívoro del género conocido como cara de perro, por la forma de la cabeza y el hocico. Se trata del murciélago cara de perro rufo del sur (Molossops olrogi), que habi…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://es.mongabay.com/short-article/2026/12/nuevo-murcielago-cara-perro-revela-extraordinaria-biodiversidad-bosque-mata-atlantica/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/16214919/IMG_9361_edit-768x512.jpg",
-      "hasRealPhoto": true,
-      "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.337Z"
-    },
-    {
-      "id": "mongabay-aHR0cHM6Ly9l",
-      "title": "Las descargas eléctricas tienen en jaque al perezoso de crin en Brasil, la ciencia ciudadana busca salvarlo",
-      "summary": "El futuro del perezoso de crin en la costa norte de Bahía, en Brasil, pende de un hilo. Clasificada como en peligro de extinción en la Lista Roja de la UICN y como vulnerable por el Instituto Chico Mendes para la Conservación de la Biodi…",
-      "paragraphs": [
-        "El futuro del perezoso de crin en la costa norte de Bahía, en Brasil, pende de un hilo. Clasificada como en peligro de extinción en la Lista Roja de la UICN y como vulnerable por el Instituto Chico Mendes para la Conservación de la Biodi…",
-        "Esta cobertura de Mongabay Latam aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://es.mongabay.com/short-article/2026/12/ciencia-ciudadana-salvar-perezoso-crin-deforestacion-descargas-electricas-brasil/",
-      "source": "Mongabay Latam",
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/16181151/Perezosos-en-peligro-de-extincion-mueren-electrocutados-en-un-balneario-de-Brasil-mongabay-latam-768x512.jpeg",
-      "hasRealPhoto": true,
-      "category": "biodiversidad",
-      "impact": "relevante",
-      "priority": 14,
-      "publishedAt": "2026-12-17T01:45:01.337Z"
-    },
-    {
-      "id": "onu-clima-aHR0cHM6Ly9u",
-      "title": "«Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua",
-      "summary": "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
-      "paragraphs": [
-        "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542269",
-      "source": "Noticias ONU - Mirada global Historias humanas",
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026-UN-Matt-Damon.jpg/image560x340cropped.jpg",
-      "hasRealPhoto": true,
-      "category": "clima",
       "impact": "alto",
-      "priority": 14,
-      "publishedAt": "2026-12-09T12:00:00.000Z"
+      "publishedAt": "2026-12-17T02:19:12.970Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "Los centros de datos de la IA se expanden sobre un valle que se queda sin agua en Perú",
+      "summary": "“Antes, cuando pasábamos el puente sobre el río Lurín, solo veíamos chacras. Ahora todo está cubierto de fábricas. La demanda de agua es más alta para todos”. La expresión de la agroecóloga Carmen Felipe-Morales, doctora en ciencias del…",
+      "paragraphs": [
+        "“Antes, cuando pasábamos el puente sobre el río Lurín, solo veíamos chacras. Ahora todo está cubierto de fábricas. La demanda de agua es más alta para todos”. La expresión de la agroecóloga Carmen Felipe-Morales, doctora en ciencias del…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
+      "url": "https://es.mongabay.com/2026/12/expansion-centros-datos-valle-peruano-sin-agua/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15132428/ABRE-GTD-768x512.jpg",
+      "hasRealPhoto": true,
+      "region": "peru",
+      "category": "biodiversidad",
+      "impact": "alto",
+      "publishedAt": "2026-12-17T02:19:12.969Z"
     },
     {
       "id": "onu-clima-aHR0cHM6Ly9u",
@@ -555,17 +498,467 @@
       "summary": "El océano regula el clima, proporciona alimentos y sostiene una economía que sería la quinta más grande del mundo si fuera un país. Sin embargo, la inversión en estudiarlo es insuficiente y los recursos científicos se concentran en unas…",
       "paragraphs": [
         "El océano regula el clima, proporciona alimentos y sostiene una economía que sería la quinta más grande del mundo si fuera un país. Sin embargo, la inversión en estudiarlo es insuficiente y los recursos científicos se concentran en unas…",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
+        "Esta cobertura de Noticias ONU - Mirada global Historias humanas presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
       ],
       "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
       "url": "https://news.un.org/feed/view/es/story/2026/12/1542259",
       "source": "Noticias ONU - Mirada global Historias humanas",
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-05-2026-Ocean-Image-Bank-Philippines.jpg/image560x340cropped.jpg",
       "hasRealPhoto": true,
-      "category": "clima",
+      "region": "peru",
+      "category": "mundo",
       "impact": "alto",
-      "priority": 14,
       "publishedAt": "2026-12-07T12:00:00.000Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "S. Maria: la nueva «serpiente ciega» nombrada en homenaje a una mujer esclavizada que ayudó a restaurar un bosque en Brasil",
+      "summary": "Un equipo de científicos describió una nueva especie de cecilia, un anfibio excavador sin patas conocido a veces como “serpiente ciega”, que al parecer habita solo en el estado brasileño de Río de Janeiro. El hallazgo se publicó en septi…",
+      "paragraphs": [
+        "Un equipo de científicos describió una nueva especie de cecilia, un anfibio excavador sin patas conocido a veces como “serpiente ciega”, que al parecer habita solo en el estado brasileño de Río de Janeiro. El hallazgo se publicó en septi…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
+      "url": "https://es.mongabay.com/short-article/2026/12/nueva-serpiente-ciega-nombrada-homenaje-mujer-esclavizada-ayudo-restaurar-bosque-brasil/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/14205131/c2-768x512.jpg",
+      "hasRealPhoto": true,
+      "region": "peru",
+      "category": "biodiversidad",
+      "impact": "relevante",
+      "publishedAt": "2026-12-17T02:19:12.971Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "El misterio de los lobos longevos: estudio sugiere que las manadas que conviven con pueblos indígenas podrían vivir más años",
+      "summary": "Los biólogos estiman que los lobos viven hasta los seis años en promedio, pero un grupo de científicos documentó a un lobo de 11 años en la costa de la Columbia Británica, en Canadá, donde está el pueblo indígena haíɫzaqv. Según un estud…",
+      "paragraphs": [
+        "Los biólogos estiman que los lobos viven hasta los seis años en promedio, pero un grupo de científicos documentó a un lobo de 11 años en la costa de la Columbia Británica, en Canadá, donde está el pueblo indígena haíɫzaqv. Según un estud…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://es.mongabay.com/short-article/2026/12/lobos-longevos-estudio-convivencia-pueblos-indigenas/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15201236/WhatsApp-Image-2026-12-15-at-3.12.20-PM-768x512.jpeg",
+      "hasRealPhoto": true,
+      "region": "peru",
+      "category": "biodiversidad",
+      "impact": "relevante",
+      "publishedAt": "2026-12-17T02:19:12.970Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "Las descargas eléctricas tienen en jaque al perezoso de crin en Brasil, la ciencia ciudadana busca salvarlo",
+      "summary": "El futuro del perezoso de crin en la costa norte de Bahía, en Brasil, pende de un hilo. Clasificada como en peligro de extinción en la Lista Roja de la UICN y como vulnerable por el Instituto Chico Mendes para la Conservación de la Biodi…",
+      "paragraphs": [
+        "El futuro del perezoso de crin en la costa norte de Bahía, en Brasil, pende de un hilo. Clasificada como en peligro de extinción en la Lista Roja de la UICN y como vulnerable por el Instituto Chico Mendes para la Conservación de la Biodi…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://es.mongabay.com/short-article/2026/12/ciencia-ciudadana-salvar-perezoso-crin-deforestacion-descargas-electricas-brasil/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/16181151/Perezosos-en-peligro-de-extincion-mueren-electrocutados-en-un-balneario-de-Brasil-mongabay-latam-768x512.jpeg",
+      "hasRealPhoto": true,
+      "region": "peru",
+      "category": "biodiversidad",
+      "impact": "relevante",
+      "publishedAt": "2026-12-17T02:19:12.969Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "Pequeños proyectos comunitarios ayudan a recuperar los arrecifes de ostras perdidos en el mundo",
+      "summary": "Durante generaciones, las familias de Pointe-au-Chien, comunidad pesquera de la costa de Luisiana, trituraron conchas de ostras para mezclarlas con el barro de sus chozas de palmito. También las convirtieron en joyas, y comían ostras en…",
+      "paragraphs": [
+        "Durante generaciones, las familias de Pointe-au-Chien, comunidad pesquera de la costa de Luisiana, trituraron conchas de ostras para mezclarlas con el barro de sus chozas de palmito. También las convirtieron en joyas, y comían ostras en…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://es.mongabay.com/short-article/2026/12/proyectos-comunitarios-recuperar-arrecifes-ostras/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15211303/Pequenos-proyectos-comunitarios-ayudan-a-devolver-a-la-vida-los-arrecifes-de-ostras-perdidos-en-el-mundo-768x512.jpg",
+      "hasRealPhoto": true,
+      "region": "peru",
+      "category": "biodiversidad",
+      "impact": "relevante",
+      "publishedAt": "2026-12-17T02:19:12.969Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "Balance ambiental de Chile 2026: retrocesos regulatorios, recortes presupuestarios y presiones en el borde costero",
+      "summary": "El 11 de marzo de 2026 marcó un punto de quiebre en la política ambiental chilena. Apenas un día después de asumir la presidencia, el gobierno de José Antonio Kast retiró de la Contraloría General de la República —el órgano autónomo enca…",
+      "paragraphs": [
+        "El 11 de marzo de 2026 marcó un punto de quiebre en la política ambiental chilena. Apenas un día después de asumir la presidencia, el gobierno de José Antonio Kast retiró de la Contraloría General de la República —el órgano autónomo enca…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://es.mongabay.com/2026/12/balance-ambiental-chile-2026-retrocesos-regulatorios-recortes-presupuestarios/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/08/09004241/Penco-sin-minera-6-768x512.jpg",
+      "hasRealPhoto": true,
+      "region": "peru",
+      "category": "biodiversidad",
+      "impact": "relevante",
+      "publishedAt": "2026-12-17T02:19:12.969Z"
+    },
+    {
+      "id": "mongabay-peru-aHR0cHM6Ly9l",
+      "title": "Un nuevo murciélago con cara de perro revela la extraordinaria biodiversidad del bosque de la Mata Atlántica",
+      "summary": "Un equipo de científicos describió una nueva especie de murciélago insectívoro del género conocido como cara de perro, por la forma de la cabeza y el hocico. Se trata del murciélago cara de perro rufo del sur (Molossops olrogi), que habi…",
+      "paragraphs": [
+        "Un equipo de científicos describió una nueva especie de murciélago insectívoro del género conocido como cara de perro, por la forma de la cabeza y el hocico. Se trata del murciélago cara de perro rufo del sur (Molossops olrogi), que habi…",
+        "Esta cobertura de Mongabay Latam · Perú presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://es.mongabay.com/short-article/2026/12/nuevo-murcielago-cara-perro-revela-extraordinaria-biodiversidad-bosque-mata-atlantica/",
+      "source": "Mongabay Latam · Perú",
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/16214919/IMG_9361_edit-768x512.jpg",
+      "hasRealPhoto": true,
+      "region": "peru",
+      "category": "biodiversidad",
+      "impact": "relevante",
+      "publishedAt": "2026-12-17T02:19:12.968Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "Senamhi emite alerta roja por lluvias extremas en el norte: Piura la más afectada el jueves",
+      "summary": "Senamhi emite alerta roja por lluvias extremas en el norte: Piura la más afectada el jueves Gestión",
+      "paragraphs": [
+        "Senamhi emite alerta roja por lluvias extremas en el norte: Piura la más afectada el jueves Gestión",
+        "Esta cobertura de Gestión presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFpWa2Rpamg5Si03Q2VITU9ROERvSVRQNTlLMUowZWZKT2xNUFdjQzYwaTdTb1FpQnNuX3d3aHBxSjJ0dDMtTEU2VHQ3bXpzY1NDQXFCbExHM3FzTktjUW5pSG9VNkJlczBzbkZTcTQ1aklpaVhfOENWXzVoeHhhaGNlcXY2RU82QzZaMHNWN2J4OWFpbEZUOU1HY0R3V185NEMxbXRHOUZGV3Zqc2gxMkdUbW9aWHNYZEVnZ3o0bEs?oc=5",
+      "source": "Gestión",
+      "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "critico",
+      "publishedAt": "2026-12-17T01:36:14.000Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "Senamhi advierte que enero y febrero de 2027 serán los meses más críticos de El Niño en el norte del Perú",
+      "summary": "Senamhi advierte que enero y febrero de 2027 serán los meses más críticos de El Niño en el norte del Perú Diario Correo",
+      "paragraphs": [
+        "Senamhi advierte que enero y febrero de 2027 serán los meses más críticos de El Niño en el norte del Perú Diario Correo",
+        "Esta cobertura de Diario Correo presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbk5IY1FvbGE5M043RjVqRmtIZldCb0hrYmlKQ3E5c0U2LUJvS1JKVmZTTE93ZWZnOEhiYnAzekRjMTFCNXdpZjZ3eTlSVGdaOElucXRVT3lzSF9EMDNXYWlrVEtQT25scUlGZE1NN0tKVTJpQmVpYjVfVURFMHQycVdhNVk3cGF1TVBKT0IwUnZRTFpsLUlpS19QMTNzWDJydVZheXl0WkxfajlQXy1uOXE4bE9KQkRrbmpOLXctTnp4NzQ4S2w5VENNc3FvMDFwX29MeTZMNVB4NjDSAe8BQVVfeXFMTWRfRDVFVlFLM1YzNW5HWV9vMkRNX2s4YWhMMUphVmxWNlZSN3AwWkZ2WVpFOFVkWlItQ2RlTWM2ZWprVnM0RmFxb2R2eGdhV0hJYy1lbjZjdGRDNFYyQmZLWkVmekVvYl92bzNFRWFzUk5EU3U1SEFHaUl2N3pEX21FSE5KcW03M29lckZ0MnhheXphem1qemVLWG5adWpnMFZ4bUFad3dUQUVWdHB5LUdYdGZDWGRmQllqM3ZucWRERzdHa09McWRma2M1T0tUQUt4ZzlmNDJfbEZNcU92cjVJZko2VFRlYTlRTXJnUkE?oc=5",
+      "source": "Diario Correo",
+      "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "critico",
+      "publishedAt": "2026-12-16T21:59:03.000Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "🔵⚪️ El Senamhi advirtió que las lluvias en la costa norte podrían superar los 300 milímetros en un solo día durante el verano de 2027 e incluso romper el récord histórico del fenómeno El Niño de 1997-1998, debido al extraordinario calentamiento del mar. 📸",
+      "summary": "🔵⚪️ El Senamhi advirtió que las lluvias en la costa norte podrían superar los 300 milímetros en un solo día durante el verano de 2027 e incluso romper el récord histórico del fenómeno El Niño de 1997-1998, debido al extraordinario calen…",
+      "paragraphs": [
+        "🔵⚪️ El Senamhi advirtió que las lluvias en la costa norte podrían superar los 300 milímetros en un solo día durante el verano de 2027 e incluso romper el récord histórico del fenómeno El Niño de 1997-1998, debido al extraordinario calen…",
+        "Esta cobertura de Instagram presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rX0lpZGFvUDZ1SGhIMmJNOTVtSmx2bUZmZzdWMXBWeDUxNVZLYV9rckNsMExKZEJ4S0s2bkVzdDNtcUoySU9SajVyTWpEeDVzbEE?oc=5",
+      "source": "Instagram",
+      "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "critico",
+      "publishedAt": "2026-12-16T16:17:03.000Z"
+    },
+    {
+      "id": "ing-ambiental-pe-aHR0cHM6Ly9u",
+      "title": "Mercurio: el Minam rastrea cómo el metal legal termina en la minería ilegal; la cronología de un control que el Perú arrastra desde 2013",
+      "summary": "Mercurio: el Minam rastrea cómo el metal legal termina en la minería ilegal; la cronología de un control que el Perú arrastra desde 2013 Tu Diario Huánuco",
+      "paragraphs": [
+        "Mercurio: el Minam rastrea cómo el metal legal termina en la minería ilegal; la cronología de un control que el Perú arrastra desde 2013 Tu Diario Huánuco",
+        "Esta cobertura de Tu Diario Huánuco presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmVyQ18zeUZLZXpYa0FqdnhmeXA5SmVGOXJON01ybVJGaUU3M1JUTmdSMTFhVWRCYkctWHlfOTlmNGRnMENCd3VKY0FKREs4Rkw0RGZrQ0dnM2NaM05kQ0w3QkZxS2s4RVJtalpvVkptNndENGRFVWhSaHcydXQyN0NiWmJiSS1BR3dPck9GdU8weVQ5bWZxQUdzYTE3U0lmVnBVRVRoN25jY1JDdTEyNFo1QQ?oc=5",
+      "source": "Tu Diario Huánuco",
+      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "ingenieria",
+      "impact": "critico",
+      "publishedAt": "2026-12-16T13:36:14.000Z"
+    },
+    {
+      "id": "ing-ambiental-pe-aHR0cHM6Ly9u",
+      "title": "Minam refuerza acciones para prevenir el desvío de mercurio hacia actividades ilegales en el Perú",
+      "summary": "Minam refuerza acciones para prevenir el desvío de mercurio hacia actividades ilegales en el Perú Rumbo Minero",
+      "paragraphs": [
+        "Minam refuerza acciones para prevenir el desvío de mercurio hacia actividades ilegales en el Perú Rumbo Minero",
+        "Esta cobertura de Rumbo Minero presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEhoMXlBZ0k0WTctanJBV2JEZ3ZseGttd2RrMFUwSkhqeFNHMXRkS0t0VzNYOGtPajhaUkdYc3FLLTA2cTZNblJ3R2N5VzN0WmtUZlh2Zm1rMzkxVWFpdmR1SzA5WFB5SFFNaWwxYTFTcUZLalhrNWRubGM5dml6WEVpRWZWb1F5dlBPZ0JlN2hzNnBYMVNuaE14Z1lDNGZtcHJDY19kdEJoaXc?oc=5",
+      "source": "Rumbo Minero",
+      "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "ingenieria",
+      "impact": "critico",
+      "publishedAt": "2026-12-15T16:10:01.000Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "Tumbes: Senamhi reporta ocurrencia de tromba marina y alerta a pescadores",
+      "summary": "Tumbes: Senamhi reporta ocurrencia de tromba marina y alerta a pescadores tvperu.gob.pe",
+      "paragraphs": [
+        "Tumbes: Senamhi reporta ocurrencia de tromba marina y alerta a pescadores tvperu.gob.pe",
+        "Esta cobertura de tvperu.gob.pe presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDV4TjQxa3g3SFZsYU9UZlJrVlhJV0Z1WkU4LXpUdndJWlJMTW1fVEl1U0RLclMxbUxjcG9YTHdNdjctOU80cldNeDRHUENmZDl5ZExTM1FfNnp1NXYtdklmaHRZeUlTVGNHZ1R1S01tYjFHTU5ZVWlfNDBsNlVRWHg5bUljYVZJREw2SHdaaEJqcmFMa0ZVMUl4N3FZQ2VkaGtsNHpodDE4UExyTnlYXzViOTFjRTQ?oc=5",
+      "source": "tvperu.gob.pe",
+      "imageUrl": "https://images.unsplash.com/photo-1527482797697-8795b05a13fe?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "alto",
+      "publishedAt": "2026-12-17T01:15:00.000Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "🔴 Senamhi anuncia lluvias de hasta 12 milímetros en Lima antes de Navidad: conoce los distritos afectados",
+      "summary": "🔴 Senamhi anuncia lluvias de hasta 12 milímetros en Lima antes de Navidad: conoce los distritos afectados Facebook",
+      "paragraphs": [
+        "🔴 Senamhi anuncia lluvias de hasta 12 milímetros en Lima antes de Navidad: conoce los distritos afectados Facebook",
+        "Esta cobertura de Facebook presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa1lnN0REN1JMUG4teXhncHI0bzNYaldJSVFOTW9ibmVaUG9BUzVVVFA1dHUwOFdNYWExQWl5akVTeDNWQmRaM0Jpcjg1cVZfeUVUdmdaYmtqTXp1YVgwdlRObVlMX3ZlYms2UU5xZnEwendJdV9XaUx4LUo2M2tTVlpuVFNBWkJzdXJoWGRJdFNCUXh1T0FiYkpyTlgyTmNPbE8tNU96VDR1aWtEYTA5cDJ2N2hUcFFjc1kzdUQ4UkhGZGdGZmJQYmx0em9xT2dhaEJrSE1NbjR3c2NqLWF0S0hpaw?oc=5",
+      "source": "Facebook",
+      "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "alto",
+      "publishedAt": "2026-12-17T00:23:06.000Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "¿Por qué no baja el calor durante la noche en Lima? Senamhi explica las razones",
+      "summary": "¿Por qué no baja el calor durante la noche en Lima? Senamhi explica las razones Agencia Andina",
+      "paragraphs": [
+        "¿Por qué no baja el calor durante la noche en Lima? Senamhi explica las razones Agencia Andina",
+        "Esta cobertura de Agencia Andina presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1RlZ0hPRU9LTzh5MGJ0N09HbGFPTWFRRFZ0X0ZFMlR4UFJSaE1Nai03bF9oNEViLTYzem5WSlNETUQ4UlRCWjBwd1Vvd0oxZTlZZ1dGZzJiWTZKSHNpXzVkNWpXQnR1dDhKa25DOWo4U0gwUzBiOU9GejhmZkhjQW9reXVqd204dW90ZDUwNC1PYzhCWnJUNGUwdk5nRU42V2xUR2cwdkxfejZpVWdubg?oc=5",
+      "source": "Agencia Andina",
+      "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "alto",
+      "publishedAt": "2026-12-16T23:52:32.000Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "Lluvias históricas en Lima entre el 22 y 26 de diciembre, con sensación térmica de 40 grados, alertó Senamhi",
+      "summary": "Lluvias históricas en Lima entre el 22 y 26 de diciembre, con sensación térmica de 40 grados, alertó Senamhi Infobae",
+      "paragraphs": [
+        "Lluvias históricas en Lima entre el 22 y 26 de diciembre, con sensación térmica de 40 grados, alertó Senamhi Infobae",
+        "Esta cobertura de Infobae presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0ZhZ2tlUjRoNE5wUXhnSmZnTXNyNnNwVGQ1dDJfUW50Y1FNRlgwNVU1S0Z5djJvNVRiYi1udGNXVEZxOFl5cEdieHpicjlneFRfWno1LUNyZ2hGSEpST2ZpYUR2aHVDa1dLbWd3eGZwRVVIbzRwZVdVcVl2TnJwRl83UmpaY2VMa0hIeGxKMXpYNUFFWDNpTTBQdUZDQWduN2lLbGc1R3ZUVktMemtuU1c2bmdfQTJnSXdTQW12TzgydGJNaVFnT19RYWhDVGgxdmROd1RsQ0dQZWRQYTVNY9IB-wFBVV95cUxNMkhmSDRBM3dpN3FaWEs4V05KWXQwLTdWQTFhOVlONTU3TFJNbjRnd2xMZGJ6S0NDV3dORWtpVU9DbllueWh2eUp0dW45QTBnYjB3d2pkWXV2MWJfTDhRdTRFZmFpT2xLcFZVN1FtaEVhckMxd2h4RmxtTGpySkNEQzBWRHhVeW9rTmJ0SEpoNmtXUFJkQkVlVkExelU2NDV6bGZ1VWZUWFNmMjI5VjZKTXBjdm5zUnliS0U2ZzUyNE1tMEszOTJkSnhjSHRhWUU0ajNCU2JrRVRhOU5iRDgtWkxnVU1ZckpFZThlNDJ3aV9MRjR0X0oxVl9wYw?oc=5",
+      "source": "Infobae",
+      "imageUrl": "https://images.unsplash.com/photo-1527482797697-8795b05a13fe?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "alto",
+      "publishedAt": "2026-12-16T13:40:00.000Z"
+    },
+    {
+      "id": "ing-ambiental-pe-aHR0cHM6Ly9u",
+      "title": "OEFA: Joanna Fischer retoma la presidencia en 24 horas tras nuevo ROF hecho a la medida para remover a Puicón",
+      "summary": "OEFA: Joanna Fischer retoma la presidencia en 24 horas tras nuevo ROF hecho a la medida para remover a Puicón Infobae",
+      "paragraphs": [
+        "OEFA: Joanna Fischer retoma la presidencia en 24 horas tras nuevo ROF hecho a la medida para remover a Puicón Infobae",
+        "Esta cobertura de Infobae presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYW1VWUEyTU4tQXg4MEdWUUZRdEZvMjgtMDdFVGJSWnpXUVJ3VjhWcHVWU1BydXQyZFZ5d0ZoT1BzNExxV2gtVlVUR0l1bEwzaFp4TGF6Y0tDeVFqQVN3MkppUUVPQldVOTFlOVRBVnhBNVRjMnB0VTZxUWc4MW12S044aHNxLXhIX0dOWjB6SW1JRC02czhuOW83Ri1Samc5ZnNvVzdocmdxMGYtc2dGRTMwNnZ5WmFtZEtqYVlQVUw5TV9hcFpkeHN5Y0vSAecBQVVfeXFMTkNfbHhTZ0J6YkpqazhQV2psWkxUeXF0c3BZeUNSOHpkVXNUT1h6V1llUU1uY0hfTVZSSDRaRUVfSjZZNkhzbHBxZUNSbHlrMWRPWE0tT3h1SWpWNUxCVUhjV0JORHlXZnVLZnpHdzRWMll4OHVCZ1BhVWZha2lxR1oxYUE3R05IRjN6VW11OFRJd292Vm9Qa2Nxcmprb2p0SVdtb3JlU0FDM056a2VDcHFWMXZYMlluVXREUGtsRDFKZUFCZWVGUjRILUNIczJZLW80cHNFdU5raGt0U0FkUjFyQ3VucFpj?oc=5",
+      "source": "Infobae",
+      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "ingenieria",
+      "impact": "alto",
+      "publishedAt": "2026-12-16T12:46:56.000Z"
+    },
+    {
+      "id": "el-nino-pe-aHR0cHM6Ly9u",
+      "title": "SENAMHI: Pronóstico del clima hoy miércoles 16 de diciembre 2026",
+      "summary": "SENAMHI: Pronóstico del clima hoy miércoles 16 de diciembre 2026 RPP Noticias",
+      "paragraphs": [
+        "SENAMHI: Pronóstico del clima hoy miércoles 16 de diciembre 2026 RPP Noticias",
+        "Esta cobertura de RPP Noticias presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2VzV3lySDdnMHF0eFJhVk5Dci1BcmhPWUw0S0x1SGxGRW9DUjh5UmVWRlgwYUxOT244LXo5ZW9TSEtnNlNsdUNzOVY5Q0ZiMUlEa1U4dHp4LV84WEYtMkZjQVBTRnVucXFHcGhDOFlZV0g3YzZ4RzJPZ08wVU51RFVpVm9rMkkwaDlOV3NPTEtRM3VTYmM5ZUZvUDN5Vm1ZTmlLU29naTlYdHN0V2N3?oc=5",
+      "source": "RPP Noticias",
+      "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "el-nino",
+      "impact": "alto",
+      "publishedAt": "2026-12-16T09:00:45.000Z"
+    },
+    {
+      "id": "ing-ambiental-pe-aHR0cHM6Ly9u",
+      "title": "Buses y mototaxis eléctricos en Perú: lo que el Gobierno alista hacia 2027, según el Minam | ECONOMIA",
+      "summary": "Buses y mototaxis eléctricos en Perú: lo que el Gobierno alista hacia 2027, según el Minam | ECONOMIA Gestión",
+      "paragraphs": [
+        "Buses y mototaxis eléctricos en Perú: lo que el Gobierno alista hacia 2027, según el Minam | ECONOMIA Gestión",
+        "Esta cobertura de Gestión presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2cwLUlVSWtKVHUyMzdyWjNJUHhEX2VtdTczZVNGTnktQk1XOW51YXltYzM5Z3VKdVZBZkJmQ1ZteU5OMEN0NFhCWjhneU9td3BWOUptVkpBbVpxSngwWXVJYVJqa21CS3dieFhqY2J3VUZ6dzI3bWN0ek1ZMGF1UlQ0aE1CTF9HSTFkam5hWTk3WmowOFdRRk1lWHF0U2I5VTJ5Y0JxZUtYSVdheUZGeUc3VWQ5bENMR1o0ckluSkM2bTg?oc=5",
+      "source": "Gestión",
+      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "ingenieria",
+      "impact": "alto",
+      "publishedAt": "2026-12-16T09:00:00.000Z"
+    },
+    {
+      "id": "ing-ambiental-pe-aHR0cHM6Ly9u",
+      "title": "MINAM y sector privado impulsan acciones conjuntas frente al cambio climático y el fenómeno El Niño para proteger a la ciudadanía",
+      "summary": "MINAM y sector privado impulsan acciones conjuntas frente al cambio climático y el fenómeno El Niño para proteger a la ciudadanía Desde Adentro",
+      "paragraphs": [
+        "MINAM y sector privado impulsan acciones conjuntas frente al cambio climático y el fenómeno El Niño para proteger a la ciudadanía Desde Adentro",
+        "Esta cobertura de Desde Adentro presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORW1rTU1MYW9UM01LRFZibW5feWhNUVE4SWM4ODZXMFpwcWpXQmY5Mk1vaDMxZWp2YUlOTktZTXJnTFhfanhfM0tPdEx2b3FjUzlXaEpNakZSXzI4ME1odGRqSU5lVkVxUzRBY28ycWZ5UTV6cC1Qa0d3MUVHVXFMaF9CdFlqOTVaRDVTc2dnSkt6NFRxQjNycmhQc2pHWjIyMXdTTkltaUVvc0hrZDYxRG9BcFFYSU5lNlFmNnpYT1RKS0pwUDVyT01ZcUY4SkZ1b3k3OUVEdS1fMDBvTUNOd2JtcGMtQXEyVFlnR00tRy0tVk5pVGxYWTF3?oc=5",
+      "source": "Desde Adentro",
+      "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "ingenieria",
+      "impact": "alto",
+      "publishedAt": "2026-12-15T23:11:51.000Z"
+    },
+    {
+      "id": "ing-ambiental-pe-aHR0cHM6Ly9u",
+      "title": "Minam: proyecto Emob Perú reducirá las emisiones contaminantes en Lima y Arequipa",
+      "summary": "Minam: proyecto Emob Perú reducirá las emisiones contaminantes en Lima y Arequipa Agencia Andina",
+      "paragraphs": [
+        "Minam: proyecto Emob Perú reducirá las emisiones contaminantes en Lima y Arequipa Agencia Andina",
+        "Esta cobertura de Agencia Andina presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Directamente vinculado a eficiencia energética, transición a renovables, huella de carbono corporativa y cumplimiento de metas ESG.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFJJclZNVWZUZjk0SWhMOEJFcUhQYTNKU09LdWlCWFYySEJWOTFVX2QzR0NaUDQ2dzdtVHZBckVacUlsT245akpGZS1wblZhZFdLUnFRWWRvUTVyM3c3b3N4aFplWHpnejVpRDBQMFdUQ2RZOVZ1R2JXOU1Uc2FhT1J2bmd3eXE0YTAtRlVjbGVFRmFtOG9ZTktYdl9EN0hEbjVNZzZWUFVfQUxBbmlhVXdYSl9IQVN6S3FuV2kwXzRsQQ?oc=5",
+      "source": "Agencia Andina",
+      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "ingenieria",
+      "impact": "alto",
+      "publishedAt": "2026-12-15T01:09:00.000Z"
+    },
+    {
+      "id": "ing-ambiental-pe-aHR0cHM6Ly9u",
+      "title": "Alumnos de la PUCP investigan la calidad del aire en Mi Perú",
+      "summary": "Alumnos de la PUCP investigan la calidad del aire en Mi Perú PuntoEdu PUCP",
+      "paragraphs": [
+        "Alumnos de la PUCP investigan la calidad del aire en Mi Perú PuntoEdu PUCP",
+        "Esta cobertura de PuntoEdu PUCP presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFEyVFpXNUd2dm9GU2czN2Q2WEZjanVhRkN1UkpwYm1BNXg1Wl9JM2JxUEZNMGpYdW82UEZRUzE2S2RxYXRmWFZwTnVYZ3Y4UlYtRkR5UEREY0hNbmVfMGhPdDVzTHNaQ1RoTTBvOHhITjE0WkdVb1RCTVQ5M08xOUs5OVBET0NFQ09Wb2tYdDhRbGZ1ajJHaW51S3BYYUZyeGo2aHREdVJmV1Frbk1rN0hLOEt3NkhsLWlQTXhkUlJ5dm5UYS1vWk0yQWZmVVphNE1kcGxYVWI4cjdiX0ZSa2RwcHQ4cHhj?oc=5",
+      "source": "PuntoEdu PUCP",
+      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "peru",
+      "category": "ingenieria",
+      "impact": "relevante",
+      "publishedAt": "2026-12-12T00:03:46.000Z"
+    },
+    {
+      "id": "onu-clima-aHR0cHM6Ly9u",
+      "title": "Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar",
+      "summary": "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+      "paragraphs": [
+        "En Tabasco, México, la UNESCO y la compañía energética Eni México trabajan con comunidades locales para restaurar ecosistemas, fortalecer la resiliencia y reducir los riesgos de desastres.",
+        "Esta cobertura de Noticias ONU - Mirada global Historias humanas presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542262",
+      "source": "Noticias ONU - Mirada global Historias humanas",
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026_UNMexico_Water1.jpg/image560x340cropped.jpg",
+      "hasRealPhoto": true,
+      "region": "latam",
+      "category": "mundo",
+      "impact": "critico",
+      "publishedAt": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "id": "onu-clima-aHR0cHM6Ly9u",
+      "title": "El Niño amenaza a más de dos millones de niños en Burundi",
+      "summary": "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la l…",
+      "paragraphs": [
+        "\"No podemos esperar a que más niños resulten afectados\", advierte Christine Jaulmes, representante interina de UNICEF en Burundi. El Niño amenaza a más de dos millones de niños con inundaciones, desplazamiento y enfermedad, mientras la l…",
+        "Esta cobertura de Noticias ONU - Mirada global Historias humanas presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542294",
+      "source": "Noticias ONU - Mirada global Historias humanas",
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Burundi-UNICEF.jpg/image560x340cropped.jpg",
+      "hasRealPhoto": true,
+      "region": "mundo",
+      "category": "mundo",
+      "impact": "critico",
+      "publishedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "id": "onu-clima-aHR0cHM6Ly9u",
+      "title": "Somalia: El Niño agrava las inundaciones y se disparan los casos sospechosos de cólera",
+      "summary": "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
+      "paragraphs": [
+        "Además de El Niño, la dejación de la ayuda humanitaria por los países donantes está causando estragos en la salud y la supervivencia de los somalíes, con hambre, enfermedades y desplazamiento.",
+        "Esta cobertura de Noticias ONU - Mirada global Historias humanas presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542248",
+      "source": "Noticias ONU - Mirada global Historias humanas",
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image560x340cropped.jpg",
+      "hasRealPhoto": true,
+      "region": "mundo",
+      "category": "mundo",
+      "impact": "critico",
+      "publishedAt": "2026-12-04T12:00:00.000Z"
+    },
+    {
+      "id": "onu-clima-aHR0cHM6Ly9u",
+      "title": "«Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua",
+      "summary": "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
+      "paragraphs": [
+        "El famoso actor norteamericano se suma a los esfuerzos del Banco Mundial por crear infraestructuras hídricas que faciliten el acceso del agua a los 2100 millones que aún no lo tienen, lo que impide su normal desarrollo.",
+        "Esta cobertura de Noticias ONU - Mirada global Historias humanas presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
+      ],
+      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
+      "url": "https://news.un.org/feed/view/es/story/2026/12/1542269",
+      "source": "Noticias ONU - Mirada global Historias humanas",
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026-UN-Matt-Damon.jpg/image560x340cropped.jpg",
+      "hasRealPhoto": true,
+      "region": "mundo",
+      "category": "mundo",
+      "impact": "alto",
+      "publishedAt": "2026-12-09T12:00:00.000Z"
     },
     {
       "id": "onu-clima-aHR0cHM6Ly9u",
@@ -573,17 +966,37 @@
       "summary": "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millone…",
       "paragraphs": [
         "Líderes, expertos y ONG se reunirán del 8 al 10 de diciembre en Abu Dabi, en la tercera Conferencia del Agua de la ONU, coorganizada con Senegal. La urgencia es real: 2100 millones de personas carecen de agua potable segura, 3400 millone…",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
+        "Esta cobertura de Noticias ONU - Mirada global Historias humanas presenta información verificable sobre la situación ambiental actual. Puedes revisar las cifras y fuentes completas en la publicación original."
       ],
       "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
       "url": "https://news.un.org/feed/view/es/story/2026/12/1542234",
       "source": "Noticias ONU - Mirada global Historias humanas",
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/05-11-2026-UNICEF-Afghanistan.jpg/image560x340cropped.jpg",
       "hasRealPhoto": true,
-      "category": "clima",
+      "region": "mundo",
+      "category": "mundo",
       "impact": "alto",
-      "priority": 14,
       "publishedAt": "2026-12-06T12:00:00.000Z"
+    },
+    {
+      "id": "efeverde-aHR0cHM6Ly9l",
+      "title": "Más de 60.000 ejemplares decomisados y 1.000 sospechosos identificados en 2026 en la operación mundial contra el tráfico de especies",
+      "summary": "París/Madrid.- La Operación Thunder, que desde 2017 coordinan Interpol y la Organización Mundial de Audanas para luchar contra el tráfico ilegal de especies y maderas, se ha saldado en su edición de 2026 con la incautación de más de 60.0…",
+      "paragraphs": [
+        "París/Madrid.- La Operación Thunder, que desde 2017 coordinan Interpol y la Organización Mundial de Audanas para luchar contra el tráfico ilegal de especies y maderas, se ha saldado en su edición de 2026 con la incautación de más de 60.000 ejemplares de fauna silvestre y productos derivados y la identificación de más de 1.000 sospechosos y 200 empresas vinculados a actividades financieras ilícitas, ha informado Interpol.",
+        "La operación, que cuenta con el apoyo del Consorcio Internacional para Combatir los Delitos contra la Vida Silvestre (ICCWC, por sus siglas en inglés) se desarrollo del 15 de septiembre al 15 de octubre en 139 países.",
+        "Las autoridades de los países participantes informaron de 3.300 incautaciones durante la operación en su décima edición, en la que participaron policías, agentes de aduanas y otros organismos encargados de hacer cumplir la ley para combatir las redes criminales implicadas en delitos relacionados con la fauna silvestre, los recursos forestales, la pesca y la minería ilegal.",
+        "Las investigaciones revelaron cómo los delincuentes siguen aprovechándose de las rutas comerciales internacionales, las cadenas de suministro legítimas y las plataformas digitales para trasladar productos medioambientales ilícitos a través de las fronteras."
+      ],
+      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
+      "url": "https://efeverde.com/mas-de-60-000-ejemplares-decomisados-y-1-110-sopechos-identificados-en-2026-en-la-operacion-mundial-contra-el-trafico-de-especies/",
+      "source": "EFE Verde",
+      "imageUrl": "https://images.unsplash.com/photo-1569163139599-0f4517e36f51?auto=format&fit=crop&w=1200&q=80",
+      "hasRealPhoto": false,
+      "region": "mundo",
+      "category": "mundo",
+      "impact": "critico",
+      "publishedAt": "2026-12-16T12:13:54.000Z"
     },
     {
       "id": "efeverde-aHR0cHM6Ly9l",
@@ -597,11 +1010,11 @@
       "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
       "url": "https://efeverde.com/salud-canina-y-recuento-de-emergencias-de-2026-en-mangas-verdes-510/",
       "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
       "hasRealPhoto": false,
-      "category": "ingenieria",
+      "region": "mundo",
+      "category": "mundo",
       "impact": "critico",
-      "priority": 12,
       "publishedAt": "2026-12-16T11:47:48.000Z"
     },
     {
@@ -617,140 +1030,12 @@
       "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
       "url": "https://efeverde.com/el-nino-castiga-la-cuenca-del-pacifico/",
       "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1569163139599-0f4517e36f51?auto=format&fit=crop&w=1200&q=80",
       "hasRealPhoto": false,
-      "category": "ingenieria",
+      "region": "mundo",
+      "category": "mundo",
       "impact": "critico",
-      "priority": 12,
       "publishedAt": "2026-12-16T10:47:01.000Z"
-    },
-    {
-      "id": "efeverde-aHR0cHM6Ly9l",
-      "title": "Preservar la cultura y el sustento: lecciones de primeros desplazados climáticos de Panamá",
-      "summary": "Ciudad de Panamá.- El primer traslado por la crisis climática en Panamá, en el que un grupo de indígenas guna de una isla caribeña fue reubicado en tierra firme en 2024 por el aumento del nivel del mar, ha dejado varias lecciones para es…",
-      "paragraphs": [
-        "Ciudad de Panamá.- El primer traslado por la crisis climática en Panamá, en el que un grupo de indígenas guna de una isla caribeña fue reubicado en tierra firme en 2024 por el aumento del nivel del mar, ha dejado varias lecciones para este tipo de desplazados: la entrega de vivienda no es suficiente y hay que preservar la cultura y el sustento de vida.",
-        "Así lo plasma un informe lanzado este martes sobre las «lecciones aprendidas» de la reubicación planificada de esos primeros desplazados climáticos oficiales de Panamá, elaborado por la Defensoría del Pueblo con el apoyo de la Cooperación Española.",
-        "«La tierra para ellos (los guna) no solamente es solamente un lugar donde poner la casa, sino que es vida, mensaje, integralidad y, además, continuidad cultural», dijo a EFE la defensora del pueblo de Panamá, Ángela Russo.",
-        "Por ello, sostuvo, el traslado «debe implicar que las personas puedan seguir desarrollando su vida sin que se incumplan sus derechos humanos a la salud, educación, a mantenerse en comunidad y, en el caso de la etnia guna, que puedan realmente seguir transmitiendo su cultura»."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://efeverde.com/preservar-la-cultura-y-el-sustento-lecciones-de-primeros-desplazados-climaticos-de-panama/",
-      "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "critico",
-      "priority": 12,
-      "publishedAt": "2026-12-16T07:24:05.000Z"
-    },
-    {
-      "id": "onu-clima-aHR0cHM6Ly9u",
-      "title": "El reciclaje de baterías: una oportunidad de 32.000 millones de dólares para proteger el planeta",
-      "summary": "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que c…",
-      "paragraphs": [
-        "El mundo utiliza más del doble de baterías que hace 15 años, pero no está suficientemente preparado para gestionar sus residuos. Un nuevo informe de la ONU revela el enorme potencial económico y ambiental de recuperar los minerales que c…",
-        "Esta cobertura de Noticias ONU - Mirada global Historias humanas aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://news.un.org/feed/view/es/story/2026/12/1542246",
-      "source": "Noticias ONU - Mirada global Historias humanas",
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/12-06-2026-Adobe-lithium.jpg/image560x340cropped.jpg",
-      "hasRealPhoto": true,
-      "category": "clima",
-      "impact": "relevante",
-      "priority": 13,
-      "publishedAt": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "id": "el-nino-pe-aHR0cHM6Ly9u",
-      "title": "Senamhi advierte que enero y febrero de 2027 serán los meses más críticos de El Niño en el norte del Perú",
-      "summary": "Senamhi advierte que enero y febrero de 2027 serán los meses más críticos de El Niño en el norte del Perú Diario Correo",
-      "paragraphs": [
-        "Senamhi advierte que enero y febrero de 2027 serán los meses más críticos de El Niño en el norte del Perú Diario Correo",
-        "Esta cobertura de Diario Correo aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbk5IY1FvbGE5M043RjVqRmtIZldCb0hrYmlKQ3E5c0U2LUJvS1JKVmZTTE93ZWZnOEhiYnAzekRjMTFCNXdpZjZ3eTlSVGdaOElucXRVT3lzSF9EMDNXYWlrVEtQT25scUlGZE1NN0tKVTJpQmVpYjVfVURFMHQycVdhNVk3cGF1TVBKT0IwUnZRTFpsLUlpS19QMTNzWDJydVZheXl0WkxfajlQXy1uOXE4bE9KQkRrbmpOLXctTnp4NzQ4S2w5VENNc3FvMDFwX29MeTZMNVB4NjDSAe8BQVVfeXFMTWRfRDVFVlFLM1YzNW5HWV9vMkRNX2s4YWhMMUphVmxWNlZSN3AwWkZ2WVpFOFVkWlItQ2RlTWM2ZWprVnM0RmFxb2R2eGdhV0hJYy1lbjZjdGRDNFYyQmZLWkVmekVvYl92bzNFRWFzUk5EU3U1SEFHaUl2N3pEX21FSE5KcW03M29lckZ0MnhheXphem1qemVLWG5adWpnMFZ4bUFad3dUQUVWdHB5LUdYdGZDWGRmQllqM3ZucWRERzdHa09McWRma2M1T0tUQUt4ZzlmNDJfbEZNcU92cjVJZko2VFRlYTlRTXJnUkE?oc=5",
-      "source": "Diario Correo",
-      "imageUrl": "https://images.unsplash.com/photo-1527482797697-8795b05a13fe?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "el-nino",
-      "impact": "critico",
-      "priority": 11,
-      "publishedAt": "2026-12-16T21:59:03.000Z"
-    },
-    {
-      "id": "el-nino-pe-aHR0cHM6Ly9u",
-      "title": "🔵⚪️ El Senamhi advirtió que las lluvias en la costa norte podrían superar los 300 milímetros en un solo día durante el verano de 2027 e incluso romper el récord histórico del fenómeno El Niño de 1997-1998, debido al extraordinario calentamiento del mar. 📸",
-      "summary": "🔵⚪️ El Senamhi advirtió que las lluvias en la costa norte podrían superar los 300 milímetros en un solo día durante el verano de 2027 e incluso romper el récord histórico del fenómeno El Niño de 1997-1998, debido al extraordinario calen…",
-      "paragraphs": [
-        "🔵⚪️ El Senamhi advirtió que las lluvias en la costa norte podrían superar los 300 milímetros en un solo día durante el verano de 2027 e incluso romper el récord histórico del fenómeno El Niño de 1997-1998, debido al extraordinario calen…",
-        "Esta cobertura de Instagram aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rX0lpZGFvUDZ1SGhIMmJNOTVtSmx2bUZmZzdWMXBWeDUxNVZLYV9rckNsMExKZEJ4S0s2bkVzdDNtcUoySU9SajVyTWpEeDVzbEE?oc=5",
-      "source": "Instagram",
-      "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "el-nino",
-      "impact": "critico",
-      "priority": 11,
-      "publishedAt": "2026-12-16T16:17:03.000Z"
-    },
-    {
-      "id": "el-nino-pe-aHR0cHM6Ly9u",
-      "title": "¿Por qué no baja el calor durante la noche en Lima? Senamhi explica las razones",
-      "summary": "¿Por qué no baja el calor durante la noche en Lima? Senamhi explica las razones Agencia Andina",
-      "paragraphs": [
-        "¿Por qué no baja el calor durante la noche en Lima? Senamhi explica las razones Agencia Andina",
-        "Esta cobertura de Agencia Andina aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1RlZ0hPRU9LTzh5MGJ0N09HbGFPTWFRRFZ0X0ZFMlR4UFJSaE1Nai03bF9oNEViLTYzem5WSlNETUQ4UlRCWjBwd1Vvd0oxZTlZZ1dGZzJiWTZKSHNpXzVkNWpXQnR1dDhKa25DOWo4U0gwUzBiOU9GejhmZkhjQW9reXVqd204dW90ZDUwNC1PYzhCWnJUNGUwdk5nRU42V2xUR2cwdkxfejZpVWdubg?oc=5",
-      "source": "Agencia Andina",
-      "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "el-nino",
-      "impact": "alto",
-      "priority": 9,
-      "publishedAt": "2026-12-16T23:52:32.000Z"
-    },
-    {
-      "id": "el-nino-pe-aHR0cHM6Ly9u",
-      "title": "🔴🔵 Senamhi alerta precipitaciones intensas en la costa y sierra para las próximas horas: estas son las 11 regiones bajo alarma🚨",
-      "summary": "🔴🔵 Senamhi alerta precipitaciones intensas en la costa y sierra para las próximas horas: estas son las 11 regiones bajo alarma🚨 Facebook",
-      "paragraphs": [
-        "🔴🔵 Senamhi alerta precipitaciones intensas en la costa y sierra para las próximas horas: estas son las 11 regiones bajo alarma🚨 Facebook",
-        "Esta cobertura de Facebook aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcFNuN0RPWGN2OVRiQmVFWEZlUy1xclBPQU9UbnRXZUpYZjQ2RTNGZXB0RFYxVExTSF9xcmh2TGVxNXpDVWdNVlBKOHRxTHhHM0RrRF9MNW1UYUN0TlYxRENTTVA1WHA2dWxvN09DbG01ZWFudURGWjZPSWQ2SUQ1VG1fck5TNFB5NGdJSjF6LXQ4RGpGNjBCVzVDVUxZcHRuYkRHSVdtZHNOaFZTRE53U09wQjFhNmZ1RVRHdTFJNWJhVG9GOXB2OXR3M0Z1Qm1id2NFMndVTG9xT3JGWDNGRzVaZS0?oc=5",
-      "source": "Facebook",
-      "imageUrl": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "el-nino",
-      "impact": "alto",
-      "priority": 9,
-      "publishedAt": "2026-12-16T19:54:02.000Z"
-    },
-    {
-      "id": "el-nino-pe-aHR0cHM6Ly9u",
-      "title": "Lluvias históricas en Lima entre el 22 y 26 de diciembre, con sensación térmica de 40 grados, alertó Senamhi",
-      "summary": "Lluvias históricas en Lima entre el 22 y 26 de diciembre, con sensación térmica de 40 grados, alertó Senamhi Infobae",
-      "paragraphs": [
-        "Lluvias históricas en Lima entre el 22 y 26 de diciembre, con sensación térmica de 40 grados, alertó Senamhi Infobae",
-        "Esta cobertura de Infobae aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0ZhZ2tlUjRoNE5wUXhnSmZnTXNyNnNwVGQ1dDJfUW50Y1FNRlgwNVU1S0Z5djJvNVRiYi1udGNXVEZxOFl5cEdieHpicjlneFRfWno1LUNyZ2hGSEpST2ZpYUR2aHVDa1dLbWd3eGZwRVVIbzRwZVdVcVl2TnJwRl83UmpaY2VMa0hIeGxKMXpYNUFFWDNpTTBQdUZDQWduN2lLbGc1R3ZUVktMemtuU1c2bmdfQTJnSXdTQW12TzgydGJNaVFnT19RYWhDVGgxdmROd1RsQ0dQZWRQYTVNY9IB-wFBVV95cUxNMkhmSDRBM3dpN3FaWEs4V05KWXQwLTdWQTFhOVlONTU3TFJNbjRnd2xMZGJ6S0NDV3dORWtpVU9DbllueWh2eUp0dW45QTBnYjB3d2pkWXV2MWJfTDhRdTRFZmFpT2xLcFZVN1FtaEVhckMxd2h4RmxtTGpySkNEQzBWRHhVeW9rTmJ0SEpoNmtXUFJkQkVlVkExelU2NDV6bGZ1VWZUWFNmMjI5VjZKTXBjdm5zUnliS0U2ZzUyNE1tMEszOTJkSnhjSHRhWUU0ajNCU2JrRVRhOU5iRDgtWkxnVU1ZckpFZThlNDJ3aV9MRjR0X0oxVl9wYw?oc=5",
-      "source": "Infobae",
-      "imageUrl": "https://images.unsplash.com/photo-1527482797697-8795b05a13fe?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "el-nino",
-      "impact": "alto",
-      "priority": 9,
-      "publishedAt": "2026-12-16T13:40:00.000Z"
     },
     {
       "id": "efeverde-aHR0cHM6Ly9l",
@@ -765,32 +1050,12 @@
       "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
       "url": "https://efeverde.com/justicia-europea-avala-renovacion-glifosato/",
       "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
       "hasRealPhoto": false,
-      "category": "ingenieria",
+      "region": "mundo",
+      "category": "mundo",
       "impact": "relevante",
-      "priority": 9,
       "publishedAt": "2026-12-16T12:17:15.000Z"
-    },
-    {
-      "id": "efeverde-aHR0cHM6Ly9l",
-      "title": "Más de 60.000 ejemplares decomisados y 1.000 sospechosos identificados en 2026 en la operación mundial contra el tráfico de especies",
-      "summary": "París/Madrid.- La Operación Thunder, que desde 2017 coordinan Interpol y la Organización Mundial de Audanas para luchar contra el tráfico ilegal de especies y maderas, se ha saldado en su edición de 2026 con la incautación de más de 60.0…",
-      "paragraphs": [
-        "París/Madrid.- La Operación Thunder, que desde 2017 coordinan Interpol y la Organización Mundial de Audanas para luchar contra el tráfico ilegal de especies y maderas, se ha saldado en su edición de 2026 con la incautación de más de 60.000 ejemplares de fauna silvestre y productos derivados y la identificación de más de 1.000 sospechosos y 200 empresas vinculados a actividades financieras ilícitas, ha informado Interpol.",
-        "La operación, que cuenta con el apoyo del Consorcio Internacional para Combatir los Delitos contra la Vida Silvestre (ICCWC, por sus siglas en inglés) se desarrollo del 15 de septiembre al 15 de octubre en 139 países.",
-        "Las autoridades de los países participantes informaron de 3.300 incautaciones durante la operación en su décima edición, en la que participaron policías, agentes de aduanas y otros organismos encargados de hacer cumplir la ley para combatir las redes criminales implicadas en delitos relacionados con la fauna silvestre, los recursos forestales, la pesca y la minería ilegal.",
-        "Las investigaciones revelaron cómo los delincuentes siguen aprovechándose de las rutas comerciales internacionales, las cadenas de suministro legítimas y las plataformas digitales para trasladar productos medioambientales ilícitos a través de las fronteras."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://efeverde.com/mas-de-60-000-ejemplares-decomisados-y-1-110-sopechos-identificados-en-2026-en-la-operacion-mundial-contra-el-trafico-de-especies/",
-      "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "relevante",
-      "priority": 9,
-      "publishedAt": "2026-12-16T12:13:54.000Z"
     },
     {
       "id": "efeverde-aHR0cHM6Ly9l",
@@ -804,11 +1069,11 @@
       "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
       "url": "https://efeverde.com/cerveza-mosquitos-may-mundomay/",
       "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1569163139599-0f4517e36f51?auto=format&fit=crop&w=1200&q=80",
       "hasRealPhoto": false,
-      "category": "ingenieria",
+      "region": "mundo",
+      "category": "mundo",
       "impact": "relevante",
-      "priority": 9,
       "publishedAt": "2026-12-16T11:30:31.000Z"
     },
     {
@@ -824,248 +1089,12 @@
       "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
       "url": "https://efeverde.com/el-ano-2026-terminara-como-el-mas-calido-desde-que-hay-registros-con-157-oc-de-media/",
       "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
       "hasRealPhoto": false,
-      "category": "ingenieria",
+      "region": "mundo",
+      "category": "mundo",
       "impact": "relevante",
-      "priority": 9,
       "publishedAt": "2026-12-16T11:24:35.000Z"
-    },
-    {
-      "id": "efeverde-aHR0cHM6Ly9l",
-      "title": "El otoño más cálido en España desde 1869 dará paso a invierno que apunta a más templado y lluvioso",
-      "summary": "Madrid.- El otoño, el más cálido registrado en España desde, al menos, 1869, con una temperatura media 2,2 grados superior a lo normal, dará paso a un invierno que podría ser «uno de los más cálidos de la serie histórica» y más lluvioso…",
-      "paragraphs": [
-        "Madrid.- El otoño, el más cálido registrado en España desde, al menos, 1869, con una temperatura media 2,2 grados superior a lo normal, dará paso a un invierno que podría ser «uno de los más cálidos de la serie histórica» y más lluvioso de lo normal en amplias zonas de España.",
-        "El otoño meteorológico, comprendido entre el 1 de septiembre y el 30 de noviembre, tuvo un carácter «extremadamente cálido», con una temperatura media de 16,6 grados, 2,2 grados por encima del promedio del periodo de referencia 1991-2020, han avanzado este miércoles los portavoces de la Agencia Estatal de Meteorología (Aemet), José Ángel Núñez y Rubén del Campo, durante la presentación del balance climático del otoño y la predicción del invierno.",
-        "En cuanto al invierno astronómico, que comenzará el 21 de diciembre a las 21:50 hora peninsular y se prolongará hasta el 20 de marzo a las 21:25 horas, podría ser uno de los más cálidos de la serie histórica y es probable que también sea más lluvioso de lo normal en gran parte de la península y en Canarias, según han dicho.",
-        "Una reconstrucción climática «muy robusta» que se remonta a 1869 ha permitido constatar que el otoño de 2026 ha sido el más cálido desde, al menos, esa fecha, ha explicado el portavoz, quien además ha destacado que de los diez otoños más cálidos registrados desde 1961, nueve pertenecen al siglo XXI."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://efeverde.com/el-otono-mas-calido-en-espana-desde-1869-dara-paso-a-invierno-que-apunta-a-mas-templado-y-lluvioso/",
-      "source": "EFE Verde",
-      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "relevante",
-      "priority": 9,
-      "publishedAt": "2026-12-16T10:21:34.000Z"
-    },
-    {
-      "id": "el-nino-pe-aHR0cHM6Ly9u",
-      "title": "SENAMHI: Pronóstico del clima hoy miércoles 16 de diciembre 2026",
-      "summary": "SENAMHI: Pronóstico del clima hoy miércoles 16 de diciembre 2026 RPP Noticias",
-      "paragraphs": [
-        "SENAMHI: Pronóstico del clima hoy miércoles 16 de diciembre 2026 RPP Noticias",
-        "Esta cobertura de RPP Noticias aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2VzV3lySDdnMHF0eFJhVk5Dci1BcmhPWUw0S0x1SGxGRW9DUjh5UmVWRlgwYUxOT244LXo5ZW9TSEtnNlNsdUNzOVY5Q0ZiMUlEa1U4dHp4LV84WEYtMkZjQVBTRnVucXFHcGhDOFlZV0g3YzZ4RzJPZ08wVU51RFVpVm9rMkkwaDlOV3NPTEtRM3VTYmM5ZUZvUDN5Vm1ZTmlLU29naTlYdHN0V2N3?oc=5",
-      "source": "RPP Noticias",
-      "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "el-nino",
-      "impact": "alto",
-      "priority": 9,
-      "publishedAt": "2026-12-16T09:00:45.000Z"
-    },
-    {
-      "id": "ing-ambiental-aHR0cHM6Ly9u",
-      "title": "Chorrillos: declaran en emergencia el manejo de residuos sólidos",
-      "summary": "Chorrillos: declaran en emergencia el manejo de residuos sólidos tvperu.gob.pe",
-      "paragraphs": [
-        "Chorrillos: declaran en emergencia el manejo de residuos sólidos tvperu.gob.pe",
-        "Esta cobertura de tvperu.gob.pe aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjk3ZzVCTi12d2dyRlJ6VkZ2eHBqTkVKWXpteWtlR1RrQlFfT3pHOTNZWGxxYmVRTER3eEJMdHQxR0p5RTJSZm5URE5xWHlxZW50S3RFYi1XazhiMGh3Vk1QZncxbWhkNjdkVGFZamExX2hCYnU0bV9ZcVk0OU1tRFdfbzJTdDROWFM0YThKTE01RC00NWM2b1UtazZZbF8tMXc2RXlKR1hFNUpDN2c?oc=5",
-      "source": "tvperu.gob.pe",
-      "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "critico",
-      "priority": 10,
-      "publishedAt": "2026-12-03T02:10:57.000Z"
-    },
-    {
-      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
-      "title": "GORE La Libertad reconoce que agua de lluvias en Trujillo no podrán controlarse y pide maquinaria pesada",
-      "summary": "GORE La Libertad reconoce que agua de lluvias en Trujillo no podrán controlarse y pide maquinaria pesada Investiga",
-      "paragraphs": [
-        "GORE La Libertad reconoce que agua de lluvias en Trujillo no podrán controlarse y pide maquinaria pesada Investiga",
-        "Esta cobertura de Investiga aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSjVVZTYxdF9wZHZ4R09EaFlmVGZlVm1IcnZ2V3lfQ29DUDhITlU3VExvaDNheXVTMkMwemgxS0RQNVV4SnZzQjFOOF9fUGlsWXhzM1YxMThxcGVRN2xzX1hvQ2VBdEpfV0NPMmpGdG5sZ0V1SUNVQ1BEdEtISXUzUHhlZkFUZWZzUkwwYzN3WFRfdHZIWHVsaTZTSzN0R09XZXM2Ul9IRkVQMjRvR3BUQXB6MWhPV2hZVFhkMmE3dXdNVEFBS2lSOW4yRVZTSFF5bGdDbE5vXzY?oc=5",
-      "source": "Investiga",
-      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "regional",
-      "impact": "alto",
-      "priority": 8,
-      "publishedAt": "2026-12-15T21:58:07.000Z"
-    },
-    {
-      "id": "ing-ambiental-aHR0cHM6Ly9u",
-      "title": "Otorgan garantías para el proyecto de tratamiento de aguas residuales en Cajamarca",
-      "summary": "Otorgan garantías para el proyecto de tratamiento de aguas residuales en Cajamarca Agencia Andina",
-      "paragraphs": [
-        "Otorgan garantías para el proyecto de tratamiento de aguas residuales en Cajamarca Agencia Andina",
-        "Esta cobertura de Agencia Andina aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT2RwZkpUNGM4aC1PT1RjanBsdE92Sld2aFBZZHE4VnJieGg5WV93M20tZEt6cno1bl9XbDBaWGVuTGlWWXZlREF2aUNCUUt2ZnNScFdIVElxSTloLWw1czQ2MHBpTEY0cjBQY1ZtaklfRFFhZFl3RW9JNjFfbWRMMmNsTzNoeHVVbm9kRXZmQUNhMUVKU3M2WXcxNkpVMnJGOEFqSzdYZDNtZm44NmYzNmlJTjhya2dz?oc=5",
-      "source": "Agencia Andina",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "alto",
-      "priority": 8,
-      "publishedAt": "2026-12-15T04:40:00.000Z"
-    },
-    {
-      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
-      "title": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Fuertes lluvias azotan a Pacasmayo, en La Libertad, dejando inundadas las calles, mercado y comercios. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
-      "summary": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Fuertes lluvias azotan a Pacasmayo, en La Libertad, dejando inundadas las calles, mercado y comercios. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitos…",
-      "paragraphs": [
-        "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | Fuertes lluvias azotan a Pacasmayo, en La Libertad, dejando inundadas las calles, mercado y comercios. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitos…",
-        "Esta cobertura de Facebook aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTGlzeHdJek1VdWpFTGc4S1lhcHRuZ3A0a2ZiTmRVOXRtTWI1X2NQa25pRENlei1SS1BfMFg1ZlN3UWQwWTZBdi02VG1ERWRKb01NZGU4dzVsbGdwT0d1OWw4cG5haFlfdnpUVUpweHJxQktKaUJqVTJzWU8ydExZT3pTSGtpN1UxUmhYZUZkb0drbnVfOEI1clFSWEUtYzVab3RnLVRIakRTRFAxVkRYb2tsanRFWGNwczdobUxvNnE3QmhTV3hPdi1NNjl4WjdxbmdMMUpCSEdMdS1IMzdDTzJPZ1dSNXFOV2xrZA?oc=5",
-      "source": "Facebook",
-      "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "regional",
-      "impact": "alto",
-      "priority": 8,
-      "publishedAt": "2026-12-12T03:02:01.000Z"
-    },
-    {
-      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
-      "title": "Predicción del estado del tiempo en Trujillo para mañana",
-      "summary": "Predicción del estado del tiempo en Trujillo para mañana Infobae",
-      "paragraphs": [
-        "Predicción del estado del tiempo en Trujillo para mañana Infobae",
-        "Esta cobertura de Infobae aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeWtUQWdGODFCVkpmaFExbkpSRUlKUjRJVUZKQnMyZWNEOVJXNklwdkJEQklRN0JOdDRHZmZjYm5yV292SUVzWUpPUm5uZnJmdnNoelFxcnVDREtZYWYtNTB3bWRUTnBZd3MzTHE4MFdiTVlPcldQWVB6aGxqRnR5b0tUSXhfMmRTNFRtNk9EM1Z5UVo3QkJtTTFFUm5MUdIBuAFBVV95cUxORWlPTWRGblNIVGhfVUZwX0V4R2FENjdMRHNGQkVacl9DVzJtYUJkNG9nMDRuMDlBNzhGblpNVWV2Z2tFYUxvYWtBdWFRWDlWanM1UzA1c1dfWldnbEpWalVUdkdKZGQydG1FN0tYbmtjYlFacnJDNktMZmlvejduU05WYUZLZG5xLTFmTVZhdDk1QldHdXJ0bTRhUWZyX1RpY3dZbHZFajNyOVFwTWtIcVktcHBYaEhP?oc=5",
-      "source": "Infobae",
-      "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "regional",
-      "impact": "relevante",
-      "priority": 7,
-      "publishedAt": "2026-12-16T22:16:00.000Z"
-    },
-    {
-      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
-      "title": "GORE La Libertad pide maquinaria pesada y advierte que lluvias en Trujillo no podrán controlarse",
-      "summary": "GORE La Libertad pide maquinaria pesada y advierte que lluvias en Trujillo no podrán controlarse Diario Ahora",
-      "paragraphs": [
-        "GORE La Libertad pide maquinaria pesada y advierte que lluvias en Trujillo no podrán controlarse Diario Ahora",
-        "Esta cobertura de Diario Ahora aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXgwNktXUncya3B4aUxJRk1hSC1fVUdLa180ckp4dHpNLUZsRTRIWXFoOVEtekZlV09xUzF0VVJuZS1fWmYydkFEcEZram1MWW1CeVk2cVNPN0xHUlNaVzFFZkFHVDVJd1V5d1NfNEVGbTBMY0s4djg5R3JwVGJvZUFB?oc=5",
-      "source": "Diario Ahora",
-      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "regional",
-      "impact": "relevante",
-      "priority": 7,
-      "publishedAt": "2026-12-16T17:55:32.000Z"
-    },
-    {
-      "id": "trujillo-lalibertad-aHR0cHM6Ly9u",
-      "title": "Lluvias intensas golpearán a Trujillo durante el verano",
-      "summary": "Lluvias intensas golpearán a Trujillo durante el verano Diario Correo",
-      "paragraphs": [
-        "Lluvias intensas golpearán a Trujillo durante el verano Diario Correo",
-        "Esta cobertura de Diario Correo aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Impacto directo en gestión de riesgos hídricos, infraestructura resiliente y planificación de contingencias industriales ante anomalías térmicas.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOakRYOUNqeWdnYXpMOHVpbnJuQTl0a3RvR2h6Rl9aZmoyZmZxcDBTalR0TTE3UDMtVUlKRS1iVFJMbURnM0I3UXBBTExuOHZaMEpPODVJempZVFBBZFJ3WGxqY3JVUG1NbTVMX092bkdnc01TeWUwNTBrUWVDcm1Ea0dzTTlXWUVUWnB2Zkk1SUNfY1ltS0xXeUxHZzFRZmV1VkNjSmRJUk9jWk1kOExNdDU0dk9hVEFvYm4tUtIB0AFBVV95cUxQaWtTYW5zUkdwbHZCTnFRUE5FUUs3WEdWT1g2bWZUdVg3S3puMFdpNUJRTDl5NXVCd2t0QWUxbVdXWGh3cXRMa3hPaC1PUXVXUl9aSFRxZjJRczJ2RzVqWkp4RWRUZ2NWN2ZjOTBjRm8wVWh5Rjl5RTRUTzNSYlloVDFrdkl4N3ZyZWl2b1BzODdmLTJyb2VoTmt5VzlpTHFpMEdzdnJ0MnJ3VEZwX3dWcjZUQ0tCaEtoSlJ0OVJBUzc1cnNCRnFLMnRpMFg3eXlN?oc=5",
-      "source": "Diario Correo",
-      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "regional",
-      "impact": "relevante",
-      "priority": 7,
-      "publishedAt": "2026-12-16T13:31:33.000Z"
-    },
-    {
-      "id": "ing-ambiental-aHR0cHM6Ly9u",
-      "title": "Alumnos de la PUCP investigan la calidad del aire en Mi Perú",
-      "summary": "Alumnos de la PUCP investigan la calidad del aire en Mi Perú PuntoEdu PUCP",
-      "paragraphs": [
-        "Alumnos de la PUCP investigan la calidad del aire en Mi Perú PuntoEdu PUCP",
-        "Esta cobertura de PuntoEdu PUCP aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFEyVFpXNUd2dm9GU2czN2Q2WEZjanVhRkN1UkpwYm1BNXg1Wl9JM2JxUEZNMGpYdW82UEZRUzE2S2RxYXRmWFZwTnVYZ3Y4UlYtRkR5UEREY0hNbmVfMGhPdDVzTHNaQ1RoTTBvOHhITjE0WkdVb1RCTVQ5M08xOUs5OVBET0NFQ09Wb2tYdDhRbGZ1ajJHaW51S3BYYUZyeGo2aHREdVJmV1Frbk1rN0hLOEt3NkhsLWlQTXhkUlJ5dm5UYS1vWk0yQWZmVVphNE1kcGxYVWI4cjdiX0ZSa2RwcHQ4cHhj?oc=5",
-      "source": "PuntoEdu PUCP",
-      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "relevante",
-      "priority": 7,
-      "publishedAt": "2026-12-12T00:03:46.000Z"
-    },
-    {
-      "id": "ing-ambiental-aHR0cHM6Ly9u",
-      "title": "Perú impulsa gestión ambiental para atraer grandes inversiones",
-      "summary": "Perú impulsa gestión ambiental para atraer grandes inversiones Rumbo Minero",
-      "paragraphs": [
-        "Perú impulsa gestión ambiental para atraer grandes inversiones Rumbo Minero",
-        "Esta cobertura de Rumbo Minero aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Relevante para la evaluación de impacto ambiental (EIA), conservación de ecosistemas y gestión sostenible en Ingeniería Industrial y Ambiental.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT081TVhXQlFTb3pZQjZtX0lEREpEWTN3ZV9ZSHRTQm8zQWM0RHczRVlMRUJXZTdYMDBrOThDMG1sdlF1Q0ZGQzRxamJQY2M0cWxuZF9keXZWWEFBaEdBc1ZmdzBnUEtYWDF2c3h3ZThrc29oT29ZQVpkTXpkNFNpUVdfd3RGNVA1WW90RlpyZEo2VzhESkdoaFFHSV9Ic0xpSTJHdG1uOUd1OUM3emowNnFiaHI?oc=5",
-      "source": "Rumbo Minero",
-      "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "relevante",
-      "priority": 7,
-      "publishedAt": "2026-09-17T07:00:00.000Z"
-    },
-    {
-      "id": "ing-ambiental-aHR0cHM6Ly9u",
-      "title": "Comisión de Medio Ambiente respalda pedido de facultades para modernizar la gestión ambiental e impulsar energías limpias",
-      "summary": "Comisión de Medio Ambiente respalda pedido de facultades para modernizar la gestión ambiental e impulsar energías limpias Congreso",
-      "paragraphs": [
-        "Comisión de Medio Ambiente respalda pedido de facultades para modernizar la gestión ambiental e impulsar energías limpias Congreso",
-        "Esta cobertura de Congreso aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Directamente vinculado a eficiencia energética, transición a renovables, huella de carbono corporativa y cumplimiento de metas ESG.",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTHJ0NHg3VllEc3VUekxFY3o0a2lja1UySHc2SHdUQml4ZmVwR3g2aXJnTFBsLUJYVVBhNjQtanBMbHU5cVMxQTNUUWwzYzgwMkQ3NWFBUjRtU1JyQmJ3eE80RU9ETlkzX2JwT1U2YmZFbFkwaDlVTmF6OUlTVDFGb19PSUU0S0tMeVdUMTlqTGZmRlAxak5RNUhlQ1B1R3JlVjFoSHVNN0xnZUdmaGF4UjRPdTVMMW8tSnFONUo3X1hHb1hiR2FjeW00RFVYLTUySnh1RzNnSzJBRjV4QUhfOFJoQmg3SDNvOVdoTEZHYlJtNlByd1pyQ29MakxWeVE?oc=5",
-      "source": "Congreso",
-      "imageUrl": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "relevante",
-      "priority": 7,
-      "publishedAt": "2026-09-07T07:00:00.000Z"
-    },
-    {
-      "id": "ing-ambiental-aHR0cHM6Ly9u",
-      "title": "Índice de calidad del aire (ICA) e Información sobre la contaminación del aire en Perú | IQAir España",
-      "summary": "Índice de calidad del aire (ICA) e Información sobre la contaminación del aire en Perú | IQAir España IQAir",
-      "paragraphs": [
-        "Índice de calidad del aire (ICA) e Información sobre la contaminación del aire en Perú | IQAir España IQAir",
-        "Esta cobertura de IQAir aborda hechos verificables de impacto ambiental actual. Puedes contrastar cifras, gráficos y declaraciones completas directamente en el medio oficial."
-      ],
-      "engineeringAngle": "Clave para sistemas de tratamiento de efluentes, monitoreo de estándares de calidad ambiental (ECA) y economía circular en procesos productivos.",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RdGFYS1JvN3I2WU1CS3Z0X25KcGxoQ2FfNnJrdWloanE0T1NpbWVNNHF5MW9acEJCUkNlSlluVy1BSGk5MlZDTkxTSDdlUlJsSmNn?oc=5",
-      "source": "IQAir",
-      "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80",
-      "hasRealPhoto": false,
-      "category": "ingenieria",
-      "impact": "alto",
-      "priority": 8,
-      "publishedAt": "2026-06-23T00:59:08.000Z"
     }
   ],
   "officialLinks": [
@@ -1078,8 +1107,16 @@
       "url": "https://www.senamhi.gob.pe/"
     },
     {
-      "name": "Mongabay Latam — Periodismo Ambiental",
-      "url": "https://es.mongabay.com/"
+      "name": "Mongabay Latam · Perú",
+      "url": "https://es.mongabay.com/tag/peru/"
+    },
+    {
+      "name": "MINAM — Ministerio del Ambiente",
+      "url": "https://www.gob.pe/minam"
+    },
+    {
+      "name": "OEFA — Fiscalización Ambiental",
+      "url": "https://www.gob.pe/oefa"
     },
     {
       "name": "ONU Noticias — Cambio Climático",
@@ -1092,14 +1129,6 @@
     {
       "name": "NASA Earth Observatory (EONET)",
       "url": "https://eonet.gsfc.nasa.gov/"
-    },
-    {
-      "name": "MINAM — Ministerio del Ambiente",
-      "url": "https://www.gob.pe/minam"
-    },
-    {
-      "name": "OEFA — Fiscalización Ambiental",
-      "url": "https://www.gob.pe/oefa"
     }
   ]
 }
